@@ -1,0 +1,126 @@
+PASS typing at caret keeps existing text
+PASS Ctrl+A selects original text without deleting it
+PASS Ctrl+C copies selected text
+PASS Shift+Left selects adjacent text
+PASS Ctrl+V replaces only selected text
+PASS backspace preserves UTF-16 text elements
+PASS host window registers mouse focus and character callbacks
+PASS note input saves via host callbacks
+PASS pin via host button
+PASS confirmation blocks underlying add
+PASS cancel delete preserves note
+PASS preset timer starts
+PASS timer pauses
+PASS timer resumes
+PASS replace running timer requires confirmation
+PASS replace confirmation commits
+PASS reset confirmation
+PASS invalid duration cannot start
+PASS decimal minutes accepted
+PASS sound and snooze pages preserve unsaved alarm draft
+PASS alarm name wheel and repeat saved
+PASS alarm toggle off
+PASS alarm toggle on
+PASS date wheel changes ring date in draft
+PASS date wheel selection saved
+PASS alarm editor routes import through shared sound settings
+PASS weekly repeat, ring length and snooze choices saved
+PASS alarm delete cancel
+PASS alarm delete confirm
+PASS schedule title and advance minutes accept typed characters
+PASS weather colors distinguish sun and rain
+PASS red warning takes priority over condition
+PASS unknown condition follows host text color
+PASS startup notice has shared date/weather heading and three rows and configured duration
+PASS startup notice opens calendar when clicked
+PASS embedded icon can be passed to host reminder API
+PASS valid WAV accepted for custom sound
+PASS custom audio copied and verified in plugin data directory
+PASS unsupported audio extension rejected
+PASS expanded tab 0
+PASS expanded tab 1
+PASS expanded tab 2
+PASS expanded tab 3
+PASS expanded tab 4
+PASS expanded tab 5
+PASS festival list clickable
+PASS festival jump opens month
+PASS expanded add note hit
+PASS expanded add note routes to tool window
+PASS expanded timer pause
+PASS active countdown end control hit
+PASS expanded timer hour arrow hit
+PASS scaled island drag adjusts same minute column
+PASS island picker drag and arrows adjust columns
+PASS active countdown replaces picker area
+PASS active countdown pauses in place
+PASS paused countdown continues in place
+PASS preset shares island picker page
+PASS island preset starts immediately
+PASS expanded click-input route includes selected time
+PASS stopwatch start hit
+PASS expanded stopwatch starts
+PASS expanded stopwatch records lap
+PASS expanded stopwatch pauses and keeps lap
+PASS world clock add hit
+PASS world city picker hit
+PASS expanded world clock adds city
+PASS expanded world clock removes city
+PASS expanded alarm tab and create entry visible
+PASS expanded alarm add opens editor
+PASS expanded alarm toggle persists
+PASS timer text rejects nonnumeric input
+PASS timer text rejects minute overflow
+PASS click-input keyboard duration with HH:mm:ss
+PASS settings opens as separate page
+PASS island time toggle hit
+PASS island seconds toggle hit
+PASS island seconds toggle updates
+PASS island reorder hit
+PASS island time moved down
+PASS full weekday style toggle hit
+PASS weekday style uses 星期四 instead of week number
+PASS island icon toggle integrated
+PASS island icon toggle updates
+PASS startup duration option hit
+PASS startup duration updates
+PASS startup field option hit
+PASS startup field toggles
+PASS saying field option hit
+PASS saying field toggles
+PASS startup preview hit
+PASS startup preview routes
+PASS morning toggle hit
+PASS morning enabled
+PASS time edit routed
+PASS morning content editor hit
+PASS evening content editor routed separately
+PASS daily cue preview routed
+PASS sound option hit
+PASS schedule sound selection
+PASS alarm import routed
+PASS scaled settings hit
+PASS animation ignores input
+PASS expanded does not auto collapse
+PASS numbers-only switch hit
+PASS numbers-only switch toggles
+PASS countdown live window switch hit
+PASS world clock live window switch hit
+PASS countdown live switch independent
+PASS other live switches keep defaults
+PASS world clock live switch can opt in
+PASS alarm hour lead control hit
+PASS alarm minute lead control hit
+PASS alarm live lead selects hours and minutes
+PASS settings returns to calendar
+PASS HH:mm input selected and edited with minute precision
+PASS mouse drag selects and replaces time text
+PASS evening title and body saved independently
+PASS editing evening preserves morning content
+PASS first typed character appends to existing morning message
+PASS preview uses unsaved draft without changing preference
+PASS cancel discards draft
+PASS host file drop imports custom sound
+PASS stop button closes ringing window
+PASS dispose clears host callbacks
+125 UI checks passed

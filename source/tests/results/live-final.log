@@ -1,0 +1,54 @@
+PASS seconds alone omit zero hours and minutes
+PASS minutes appear at the first minute without a zero hour
+PASS hours restore the full time while keeping zero minutes meaningful
+PASS idle tools create no live bubbles
+PASS idle live scheduler skips work without repeated allocations
+PASS running countdown registers one compact bubble
+PASS countdown opens its own compact panel, not the full calendar
+PASS compact panel renders: live-countdown.png
+PASS live detail cache avoids per-frame text allocations
+PASS compact timer buttons respect target and animation size
+PASS snapshot refresh does not register each tick
+PASS render getter makes no per-frame allocation
+PASS stopwatch registers separately with compact seconds
+PASS stopwatch opens a compact lap panel
+PASS compact panel renders: live-stopwatch.png
+PASS numbers-only removes stopwatch labels and seconds suffix
+PASS numbers-only preserves countdown digits
+PASS numbers-only preserves interactive detail page
+PASS turning numbers-only off restores labels
+PASS turning off countdown bubble preserves the running timer
+PASS re-enabling countdown restores its bubble once
+PASS paused stopwatch remains available for resume
+PASS paused countdown remains available for resume
+PASS compact countdown shows paused state
+PASS resetting both tools releases their bubbles
+PASS faraway alarm does not require a permanent bubble
+PASS configurable hour lead can include a distant alarm
+PASS alarm bubble appears within one hour
+PASS alarm has its own compact detail panel
+PASS compact panel renders: live-alarm.png
+PASS compact panel renders: live-alarm-lead.png
+PASS lead editor stays inside compact panel
+PASS alarm lead hours and minutes saved
+PASS compact alarm off control disables alarm and removes bubble
+PASS fired single alarm does not reappear
+PASS world clock only appears after opt in
+PASS world clock displays all selected cities in one compact panel
+PASS compact panel renders: live-world-clock.png
+PASS compact panel renders: live-city-picker.png
+PASS world clock city selection is inside the live panel
+PASS selected city persists and joins the displayed group
+PASS deselected city leaves the group
+PASS panel shrinks to selected cities after editing
+PASS empty selection keeps an editable world clock bubble
+PASS a city can be selected again from the empty state
+PASS world clock does not re-register per second
+PASS world clock off releases its bubble
+PASS host-disabled empty handle is not retried every second
+PASS next activity after host re-enable registers normally
+PASS compact countdown pause control updates bubble
+PASS compact countdown resume control updates bubble
+PASS compact countdown end control unregisters bubble
+PASS dispose unregisters all live windows
+LIVE CHECKS: 53

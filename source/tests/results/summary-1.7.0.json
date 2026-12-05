@@ -1,0 +1,33 @@
+{
+  "version": "1.7.0",
+  "date": "2026-11-13",
+  "checks": [
+    {
+      "log": "core-final.log",
+      "passed": 103
+    },
+    {
+      "log": "tools-final.log",
+      "passed": 84
+    },
+    {
+      "log": "ui-final.log",
+      "passed": 125
+    },
+    {
+      "log": "performance-checks.log",
+      "passed": 33
+    },
+    {
+      "log": "live-final.log",
+      "passed": 53
+    }
+  ],
+  "totalPassed": 398,
+  "hostCommit": "a661767de8cc8be8f7577a405cf3153ef6320040",
+  "target": "net10.0-windows10.0.19041.0",
+  "buildWarnings": [
+    "Existing WindowsBase reference version conflict MSB3277"
+  ],
+  "windowsDesktopTested": false
+}

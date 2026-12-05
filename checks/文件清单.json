@@ -1,0 +1,1842 @@
+[
+  {
+    "path": "00-从这里开始.md",
+    "bytes": 2889,
+    "sha256": "a354e046361c1d283f4c19acb85b67d850b20efb14e8cee009449a2ce6eb1fb4"
+  },
+  {
+    "path": "AGENTS.md",
+    "bytes": 3781,
+    "sha256": "be9fc7d51d95b8b2a9e7431650c914e850e18466a27f8644172d665b6b3b8824"
+  },
+  {
+    "path": "checks/entry-checks/EntryChecks.csproj",
+    "bytes": 211,
+    "sha256": "38e201f047792df530db8c7d157c2b6b19d1ed2e4134dba5da5c59e97d3b0da2"
+  },
+  {
+    "path": "checks/entry-checks/Program.cs",
+    "bytes": 1391,
+    "sha256": "a193544fcb635389819478732cc15f767017ee4f0a5f688d2f6c39815294456d"
+  },
+  {
+    "path": "checks/verify_bundle.py",
+    "bytes": 1293,
+    "sha256": "7beae96197213d0c740d57990021f5c783fce2895b102e7e2347c6ec381e113f"
+  },
+  {
+    "path": "checks/发布核对.json",
+    "bytes": 1600,
+    "sha256": "ccfc6acf527bb9c3ac1afc1381d172b26673ca598e2f43eddd9c623d279787ba"
+  },
+  {
+    "path": "docs/MSP三插件整合.md",
+    "bytes": 1749,
+    "sha256": "d3ab015d104e1d7cfc9720bfb6b9094c63d3b9e4b345c7bafa1252d147f4b8b6"
+  },
+  {
+    "path": "docs/Windows验收清单.md",
+    "bytes": 1666,
+    "sha256": "081ae6d29901abdbeaca591b2e343d511291aab50a04d954e41595e676057e5a"
+  },
+  {
+    "path": "docs/制作与核验流程.md",
+    "bytes": 5902,
+    "sha256": "cf4fb2f75c8805e2a81c213a6ec97699cc8b1aded7a79c410605524bfd9e3f4e"
+  },
+  {
+    "path": "docs/历次验证记录.md",
+    "bytes": 18622,
+    "sha256": "b847d89fd9e7b2689b933fab9c5d7be902903f1f8ab741c421df464f758f7087"
+  },
+  {
+    "path": "docs/天气MSP完整接口.md",
+    "bytes": 5810,
+    "sha256": "e0593e45747a26f8f86f9ba93c0737a0914ddcd4dc268d6602031e6411480ba5"
+  },
+  {
+    "path": "docs/当前状态与开发经过.md",
+    "bytes": 5102,
+    "sha256": "189f40b4d73ca0e03680289d5771c5673247491383ad3a62b261a3a93eb3f22b"
+  },
+  {
+    "path": "docs/性能优化与按需加载.md",
+    "bytes": 7726,
+    "sha256": "20304d26b2961d2ebcf59bf14d69266b67a8a43a8d4c6189296a729744951664"
+  },
+  {
+    "path": "docs/接手指南-1.7.3.md",
+    "bytes": 5370,
+    "sha256": "3b8f802d3bc146249d928828fde8aa842e354cef8f3fedf15b832bcac76a8c93"
+  },
+  {
+    "path": "docs/日历上架资料.md",
+    "bytes": 8912,
+    "sha256": "9c3e58031b01e2a9ee8c534ff6ec9a934147c1ca9f354eb6058c715ebcb920fd"
+  },
+  {
+    "path": "docs/日历使用手册.md",
+    "bytes": 40717,
+    "sha256": "17b0682f74a22a529d57db345250a0fad52785a43b385e04b7ee3192c89398e7"
+  },
+  {
+    "path": "docs/日历接口审查.md",
+    "bytes": 19016,
+    "sha256": "68d27dca40a55b65453c9c81b881c9cde294670a650b7a7b63d40bf9dbc6033e"
+  },
+  {
+    "path": "docs/更新汇总-1.7.0-1.7.1.md",
+    "bytes": 3667,
+    "sha256": "e141d15a528be5bd93d15db2f45326add9dd641d0e3fa5dbed0203e6f33612ff"
+  },
+  {
+    "path": "docs/更新汇总-1.7.2-1.7.3.md",
+    "bytes": 1153,
+    "sha256": "61145646c8d7c2b930767c1da10e0c3e97a323d9db93a37fcfba2feac8ff77bc"
+  },
+  {
+    "path": "docs/本次改动与接手要点-1.7.0.md",
+    "bytes": 4978,
+    "sha256": "70c188de069acbf93827b13f6991de70083e72dc967196e186db2d369042404b"
+  },
+  {
+    "path": "docs/本次改动与接手要点-1.7.1.md",
+    "bytes": 1858,
+    "sha256": "0b8a5cbe0265071a4f8714a3d7cf6211a320ea00f668214073d9df4c1c13bf01"
+  },
+  {
+    "path": "history/CalendarPlanner-handoff-v1.6.3.zip",
+    "bytes": 4587720,
+    "sha256": "78cf01618e1ef2f748cf821fca221a0a65523fb0fe8caea6f5193cdbd3df04d5"
+  },
+  {
+    "path": "history/CalendarPlanner-source-v1.6.5.zip",
+    "bytes": 303357,
+    "sha256": "06904ef7d413aff9ed067af1988cd2373c4a467e07ed50129735aeef254832ac"
+  },
+  {
+    "path": "history/CalendarPlanner-source-v1.6.6.zip",
+    "bytes": 306117,
+    "sha256": "2634265108b42327612f0aad77e647d10c7ff229972211bbe20d0d1c40df094b"
+  },
+  {
+    "path": "history/CalendarPlanner-source-v1.6.7.zip",
+    "bytes": 306104,
+    "sha256": "da80bfe4f0d64c42401dacb993a8000db312064c4e334f146b1a35ed5f4fd2e6"
+  },
+  {
+    "path": "history/CalendarPlanner-source-v1.6.8.zip",
+    "bytes": 309415,
+    "sha256": "22f2a97c60e798144ad01c617772c497606160d41d43063f6100c2df817894d7"
+  },
+  {
+    "path": "history/CalendarPlanner-source-v1.7.0.zip",
+    "bytes": 343194,
+    "sha256": "c2d00e85d535241525fdfff2213e9e59b01922b0b6c6b15b7d58b8e41ef037c0"
+  },
+  {
+    "path": "history/CalendarPlanner-source-v1.7.1.zip",
+    "bytes": 353907,
+    "sha256": "cf329b6bda3aff8e61286b9516a6f70cb73ee1cdd07c772fdd2ab091d3d7052d"
+  },
+  {
+    "path": "history/CalendarPlanner-source-v1.7.2.zip",
+    "bytes": 533101,
+    "sha256": "313fd5cf0eee339eeb1ab8675bf18ad1f3cb05e90b26cfa73447d8202412a36e"
+  },
+  {
+    "path": "history/CalendarPlanner-v1.6.5.zip",
+    "bytes": 253733,
+    "sha256": "7596a676521fd401fd5ea2efbe89f94e21520e25742204e5ff2ec64a440b2ce8"
+  },
+  {
+    "path": "history/CalendarPlanner-v1.6.6.zip",
+    "bytes": 256060,
+    "sha256": "3e6b12483b5a9f88b1bd09de52c99c07a0ab868e953105b35919c9df8e81dd81"
+  },
+  {
+    "path": "history/CalendarPlanner-v1.6.7.zip",
+    "bytes": 256054,
+    "sha256": "13a49e9e97685b86d8b9cad1b3939b323b02c345664820a71ebfba4e393a2899"
+  },
+  {
+    "path": "history/CalendarPlanner-v1.6.8.zip",
+    "bytes": 260066,
+    "sha256": "8f2e6f5ac3921531aff6529b35007995854aab5a0c34d8fbd0b3b64d42476790"
+  },
+  {
+    "path": "history/CalendarPlanner-v1.7.0.zip",
+    "bytes": 288631,
+    "sha256": "3ae3edc79248ff0f1ac7459be2d34d0b2aa3786bb9f718f55a3f5c415e0e3da1"
+  },
+  {
+    "path": "history/CalendarPlanner-v1.7.1.zip",
+    "bytes": 289932,
+    "sha256": "c32bf184be8b8569db7eebeab5a0aef9684720a7ac107c4d7a991c9533f3ed00"
+  },
+  {
+    "path": "history/CalendarPlanner-v1.7.2.zip",
+    "bytes": 293076,
+    "sha256": "0721319a74835eb47e16dc713f8cfc36898b427eef05c1afd49a60176a8121fd"
+  },
+  {
+    "path": "history/MSP-v1.6.4-原始说明.md",
+    "bytes": 5524,
+    "sha256": "629c6fffed696c7075bb8115953628b68296df21737d26a0d252caab45ba60f8"
+  },
+  {
+    "path": "history/MSP-启动通知整合-三插件源码与安装包.zip",
+    "bytes": 680872,
+    "sha256": "f02b53930febdb3b7d2d3c4da349625eec17e3eb036c4e906473405b12893b3f"
+  },
+  {
+    "path": "history/original-v1.6.3-docs/功能与源码.md",
+    "bytes": 4229,
+    "sha256": "8b312c4089374130a314bebaf21dbc3a7a1ebf76fa3bc653d22345d8155163be"
+  },
+  {
+    "path": "history/original-v1.6.3-docs/发布与验收.md",
+    "bytes": 3210,
+    "sha256": "6eebce91835360003ba737a57efe39ef68cfd600c619ad7e0c51ca1f3ab439fa"
+  },
+  {
+    "path": "history/original-v1.6.3-docs/开发经过.md",
+    "bytes": 3660,
+    "sha256": "04d4d7c3307c357dcc7fc25b22d6db35e2330b5c86eda0215cd2cd753f874d47"
+  },
+  {
+    "path": "history/original-v1.6.3-docs/日历日程-使用说明.md",
+    "bytes": 28221,
+    "sha256": "e2f43335823410aa3b9d5faffb421be65b130debd1c86591c75c0d6391ea28d3"
+  },
+  {
+    "path": "history/original-v1.6.3-入口.md",
+    "bytes": 1366,
+    "sha256": "db18570c0e258271d87874048699163760a2a0781ded17acbe886eb91ecc6bc2"
+  },
+  {
+    "path": "history/previous-delivery/CalendarPlanner-source-v1.6.9.zip",
+    "bytes": 310643,
+    "sha256": "9877c99167613c26e6c8ade852c9207540ca137ead721d81560c0fa695f619d3"
+  },
+  {
+    "path": "history/previous-delivery/CalendarPlanner-v1.6.9.zip",
+    "bytes": 260891,
+    "sha256": "68f14a5eed7c9a93230e6b64a3bef517154eebe122472bfd97b426ddd08413c8"
+  },
+  {
+    "path": "history/unified-2026-11-12-docs.zip",
+    "bytes": 72981,
+    "sha256": "66d62803d3a9df6f5552e07354c669a8992a3043d973a6224165830a74878b1b"
+  },
+  {
+    "path": "history/unified-2026-11-13-docs.zip",
+    "bytes": 72859,
+    "sha256": "3f823ea29a4b83da8e5dc0091d7a4c5eb90b60f41a54816a87ab43d73f0ecdf1"
+  },
+  {
+    "path": "history/unified-2026-11-14-docs.zip",
+    "bytes": 94782,
+    "sha256": "f84f7821adc27493c1dac2fd69c7bb0c36b41463d1dbbd248ef32163b74ab937"
+  },
+  {
+    "path": "qa/expanded.png",
+    "bytes": 38259,
+    "sha256": "5766ace4f5ddd9275b159d9224dbd87fcb148cd3e2d843fa2cf967beb4335615"
+  },
+  {
+    "path": "qa/live-digits.png",
+    "bytes": 3417,
+    "sha256": "1cc9b4383636d395c87aed004e3e84301a6a89bae0a387d8e3a831022473ff12"
+  },
+  {
+    "path": "qa/live-settings.png",
+    "bytes": 46350,
+    "sha256": "98ab1a87c9a0f869fb8f6d3eecaebca42c645cf99f6272957f39353a12d25085"
+  },
+  {
+    "path": "qa/performance-settings.png",
+    "bytes": 48760,
+    "sha256": "64466f61e2cb007a4a0f33f2fc81a7f5a6955da566dee9a39b52a8961dbd6bb6"
+  },
+  {
+    "path": "qa/startup-notice.png",
+    "bytes": 9122,
+    "sha256": "5dd63068b8d1211e55ece10eef5cad4d35c577747bcfe3edcd10304acc1ac400"
+  },
+  {
+    "path": "qa/theme-dark.png",
+    "bytes": 67267,
+    "sha256": "45f81ee6ac53a06e0c281d3827e56e2c15f5993f5c3a4299882b76247a9f8972"
+  },
+  {
+    "path": "qa/theme-light.png",
+    "bytes": 65006,
+    "sha256": "75d6c1ea979404822076fe75d74d62566f624ab5e85857c4400dc6e55b4fc846"
+  },
+  {
+    "path": "qa/warning-dark.png",
+    "bytes": 11547,
+    "sha256": "506e2cf2a9ecd15f2bd3f272e3d7abaceb34ef36d7b4990ac06d65e8e4e26a31"
+  },
+  {
+    "path": "qa/warning-light.png",
+    "bytes": 10933,
+    "sha256": "10258293abeebc0ab5c869473ad5361526a0ddb8a3662a852e744bb0ca6db49b"
+  },
+  {
+    "path": "reference/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "path": "reference/Msp.dll",
+    "bytes": 123392,
+    "sha256": "407b2c86003ba26c30e2115a836f6799824d5fc0ade7c8358e04fa789b6b5346"
+  },
+  {
+    "path": "reference/NAudio.Core.dll",
+    "bytes": 187904,
+    "sha256": "fcf493fc47a2f478a65303886b975fbdbf714cbb1f2d79f7fce97e4bb16b01a8"
+  },
+  {
+    "path": "reference/NAudio.Wasapi.dll",
+    "bytes": 179200,
+    "sha256": "618ef0e49d64e7a66dfe64bbf6ae81705b9d9683d8a9f321e5c3024d666bdf82"
+  },
+  {
+    "path": "reference/NPS_PluginsAPI.md",
+    "bytes": 81401,
+    "sha256": "908144a594d5f5085c0ba39f32ab120d5ec58de0816ec641467a4a342a6cb699"
+  },
+  {
+    "path": "reference/NotchPeninsula.dll",
+    "bytes": 2170368,
+    "sha256": "1822da67b88cb1e410f5e17c4c0f303a90ea966a9e0a79e3190d059be732280b"
+  },
+  {
+    "path": "reference/Plugin/LiveWindowApi.cs",
+    "bytes": 9343,
+    "sha256": "109fef2a91a6664b71db7bb4f0d9df17a38f109f3f64e4def26216bce3dfd426"
+  },
+  {
+    "path": "reference/Plugin/PluginApi.cs",
+    "bytes": 12826,
+    "sha256": "2e46776c695f4d0706d5c9f0f8d62ccc24cb97c934cbb6dbb8b1df1888f7aead"
+  },
+  {
+    "path": "reference/Plugin/WidgetKit.cs",
+    "bytes": 9141,
+    "sha256": "71b3162e8d1934fd59e471ada4ab0796092081d3883e19beb5c9e980a3ca5257"
+  },
+  {
+    "path": "reference/SkiaSharp.dll",
+    "bytes": 437288,
+    "sha256": "fd58d57ff4ae221b385449b90bd582b9ce47e56727cf024bcee53660c5bfbe6e"
+  },
+  {
+    "path": "reference/来源.md",
+    "bytes": 359,
+    "sha256": "7ba4b72832e8940832e6bef6fa7db2a281352ea19816ee70dc08c9bc9deb79d7"
+  },
+  {
+    "path": "release/CalendarPlanner-source-v1.7.3.zip",
+    "bytes": 563996,
+    "sha256": "ae7849feeb2e6195c65ffac86cb8702f8c908866ca1c35a9917cfbae22add6b3"
+  },
+  {
+    "path": "release/CalendarPlanner-v1.7.3.zip",
+    "bytes": 294642,
+    "sha256": "a6a0cbe253167d9a4032ce2b6b17f5527fa6dec81a6b3d14f73adaedd6229243"
+  },
+  {
+    "path": "release/OneSaying-1.4.0-MSP.zip",
+    "bytes": 28703,
+    "sha256": "50a1ee8e167e07e2ecc324132a4e5cafa5f483f09d567b6f39c6cfd3b350d1e0"
+  },
+  {
+    "path": "release/Weather-1.3.1-MSP.zip",
+    "bytes": 42280,
+    "sha256": "40d9c6898fe1eec453676a77b6d203a53c3a244ec866a7461e3f83391bb7a7f0"
+  },
+  {
+    "path": "source/CalendarPlanner/API-REVIEW.md",
+    "bytes": 19016,
+    "sha256": "68d27dca40a55b65453c9c81b881c9cde294670a650b7a7b63d40bf9dbc6033e"
+  },
+  {
+    "path": "source/CalendarPlanner/CalendarBrief.cs",
+    "bytes": 2027,
+    "sha256": "feca182cfb6f87b0836e43b8067ad4a840f555a5de768fa0f84ff91f85a21e32"
+  },
+  {
+    "path": "source/CalendarPlanner/CalendarCore.cs",
+    "bytes": 14367,
+    "sha256": "0c02f9bdb8297755e3d14e37dadd21508fdcb4b7101a46b8602cc5b2aab03853"
+  },
+  {
+    "path": "source/CalendarPlanner/CalendarDetail.cs",
+    "bytes": 53700,
+    "sha256": "8d34379314ba4d6aac8bf16309dcb1acc44cad8318bc2bb4d56a0fc3666a310e"
+  },
+  {
+    "path": "source/CalendarPlanner/CalendarDetailPerformance.cs",
+    "bytes": 11696,
+    "sha256": "9b65cbcb4915f6ad0ce6e6bd3ce558ee7599a69f5b7efcde172c2b255cf9a0b9"
+  },
+  {
+    "path": "source/CalendarPlanner/CalendarIcon.cs",
+    "bytes": 946,
+    "sha256": "c52e011cf80fcfb93abc432b1ac29089b088ab75b0b8236ec5267dd4516e913b"
+  },
+  {
+    "path": "source/CalendarPlanner/CalendarPageData.cs",
+    "bytes": 9869,
+    "sha256": "1b3a83a51db303567c425287498ff5e342cfbab527fc2bea5aac55cd1e64a8e4"
+  },
+  {
+    "path": "source/CalendarPlanner/CalendarPlanner.csproj",
+    "bytes": 2520,
+    "sha256": "a39ce14def44db03d8364ca22c8f1ff81701827c369b78bef63bbbfe3b9dd1f5"
+  },
+  {
+    "path": "source/CalendarPlanner/CalendarPlugin.cs",
+    "bytes": 36675,
+    "sha256": "05f3e48303f5bd1f30a323a88afa52101c63e206e5a3c259c8fe522431801040"
+  },
+  {
+    "path": "source/CalendarPlanner/ClockTools.cs",
+    "bytes": 3530,
+    "sha256": "704aad240f292b44d15a7c7c542bffc5915f42f0a8b9be3ccc2b65c0bd5c8732"
+  },
+  {
+    "path": "source/CalendarPlanner/DetailSizing.cs",
+    "bytes": 599,
+    "sha256": "7b4aef87acc03fd05be5c5741000913e112179a66babf8012995a6a58ac7ba08"
+  },
+  {
+    "path": "source/CalendarPlanner/Festivals.cs",
+    "bytes": 2904,
+    "sha256": "92e31e34ac6d4a6519a532ba4cd4cebbbce2f40eb4b934b8e3274e2d11d00660"
+  },
+  {
+    "path": "source/CalendarPlanner/HostWindows.cs",
+    "bytes": 21756,
+    "sha256": "69eb1341abd068c4a6a01da09e9b14c90c2cd13eaf18764bc911cc46c9434533"
+  },
+  {
+    "path": "source/CalendarPlanner/IslandDisplay.cs",
+    "bytes": 6035,
+    "sha256": "561ee86cdd1b289ac21594e412e1a276cca796756ee0b6dc2a2952f4547a9ba6"
+  },
+  {
+    "path": "source/CalendarPlanner/LICENSE",
+    "bytes": 1063,
+    "sha256": "ed93f634d042172c7b5366245b1678e0451a0cb9525364a06f5890143fedda5f"
+  },
+  {
+    "path": "source/CalendarPlanner/LUCIDE-LICENSE.txt",
+    "bytes": 842,
+    "sha256": "cc7a5f9bf03f8efbbad293e059e8e46d3a89e521e42954162d5f4b9be05c3cf7"
+  },
+  {
+    "path": "source/CalendarPlanner/LiveTimeDetailPage.cs",
+    "bytes": 13753,
+    "sha256": "69d839a4abac617315f3af38d984141fee38b5aacc57586f33e23468434739b7"
+  },
+  {
+    "path": "source/CalendarPlanner/LiveTimeWindows.cs",
+    "bytes": 12767,
+    "sha256": "5dfd43924b217942769681609864541c31048b7f958fb7d1c17211f7a81f89d4"
+  },
+  {
+    "path": "source/CalendarPlanner/MARKETPLACE.md",
+    "bytes": 8912,
+    "sha256": "9c3e58031b01e2a9ee8c534ff6ec9a934147c1ca9f354eb6058c715ebcb920fd"
+  },
+  {
+    "path": "source/CalendarPlanner/NativeDesktop.cs",
+    "bytes": 3058,
+    "sha256": "68c218d9e4d1cf7fe3c03c1a750154d43ff3832cc80350fd9807b08cb3997cd2"
+  },
+  {
+    "path": "source/CalendarPlanner/PERFORMANCE.md",
+    "bytes": 7726,
+    "sha256": "20304d26b2961d2ebcf59bf14d69266b67a8a43a8d4c6189296a729744951664"
+  },
+  {
+    "path": "source/CalendarPlanner/PerformanceOptions.cs",
+    "bytes": 1534,
+    "sha256": "22ab8f1b7f7dae2b71f3d68b797655c74f04f05f780f0afa2983e19c284f4a10"
+  },
+  {
+    "path": "source/CalendarPlanner/PlannerUi.cs",
+    "bytes": 8942,
+    "sha256": "35d1eef3c3038ee66045f3850f816ce5433cf2c51ee1b6b12ca8a666161b4155"
+  },
+  {
+    "path": "source/CalendarPlanner/ProductivityCore.cs",
+    "bytes": 20893,
+    "sha256": "d70c1e619fbde383306ebb81bccef6520e078a4a9b82d86c42f8441a495d02d0"
+  },
+  {
+    "path": "source/CalendarPlanner/ProductivityWindow.cs",
+    "bytes": 24035,
+    "sha256": "63573f310f53e5d9113bf2494ec7993328b8e8b6f9aa9deca532eff93bb4e716"
+  },
+  {
+    "path": "source/CalendarPlanner/README.md",
+    "bytes": 40717,
+    "sha256": "17b0682f74a22a529d57db345250a0fad52785a43b385e04b7ee3192c89398e7"
+  },
+  {
+    "path": "source/CalendarPlanner/ReminderAudio.cs",
+    "bytes": 4234,
+    "sha256": "41e24beb70faf96efb7c9b76b468d15fe0b8f43facb4a67681ba7c53a64c038a"
+  },
+  {
+    "path": "source/CalendarPlanner/ReminderSettings.cs",
+    "bytes": 4096,
+    "sha256": "f18980a93bb9f6432582b926ec230c401340a2dd0313de2efca1f37e524dcc66"
+  },
+  {
+    "path": "source/CalendarPlanner/SettingsWindows.cs",
+    "bytes": 8275,
+    "sha256": "1228cf549fe5a7b665bdce92cce2e97427d54f239581ef6193ebd46310c3e3af"
+  },
+  {
+    "path": "source/CalendarPlanner/SolarTerms.cs",
+    "bytes": 15982,
+    "sha256": "6758ce407ee893beb4fe615a3438f2b87eb2a959c7151c6dc819f412e70fec0b"
+  },
+  {
+    "path": "source/CalendarPlanner/StartupMspClient.cs",
+    "bytes": 6275,
+    "sha256": "c92578d2d145ff82db173818541f4f1cde4717ca52b0bdb4ead84a4a6cd981e0"
+  },
+  {
+    "path": "source/CalendarPlanner/StartupNoticePage.cs",
+    "bytes": 3547,
+    "sha256": "af293c87ffcffee81bc751ec6cb2708b5c42ccb7a783e05959a5e6bcab70c15b"
+  },
+  {
+    "path": "source/CalendarPlanner/TYME-LICENSE.txt",
+    "bytes": 1062,
+    "sha256": "ae9b2bb043f3b5992fdd65e8ff9878abfbbf8bb158afbeb14bd55294236f9a5f"
+  },
+  {
+    "path": "source/CalendarPlanner/TextEditBuffer.cs",
+    "bytes": 2395,
+    "sha256": "c7e4cb58d6e925238a276d9b7542ed5476ba2a67a6860bd633328db3c7129ab0"
+  },
+  {
+    "path": "source/CalendarPlanner/TextEditorView.cs",
+    "bytes": 6600,
+    "sha256": "7b2439892693c38079c9160e6d91797a7f355e678e8eea8589d428b16148bc36"
+  },
+  {
+    "path": "source/CalendarPlanner/VALIDATION.md",
+    "bytes": 18622,
+    "sha256": "b847d89fd9e7b2689b933fab9c5d7be902903f1f8ab741c421df464f758f7087"
+  },
+  {
+    "path": "source/CalendarPlanner/WeatherAppearance.cs",
+    "bytes": 7263,
+    "sha256": "717695a2eaeb49b7ae348d32a850837f44c90b8a5463cdf912059957106029fa"
+  },
+  {
+    "path": "source/CalendarPlanner/assets/calendar-days.png",
+    "bytes": 7777,
+    "sha256": "0b05bd23bce2a5aa858e2a65891d8bbdb4f39762ca03c345061ea13886c7a772"
+  },
+  {
+    "path": "source/CalendarPlanner/assets/calendar-days.svg",
+    "bytes": 558,
+    "sha256": "6cca92cc6f373eba12c33cda531998767adbb1be756ddad7720eeaac7a2b6484"
+  },
+  {
+    "path": "source/CalendarPlanner/build.ps1",
+    "bytes": 2895,
+    "sha256": "c952013797dca685ba5c1ca22500de6334bcd58755f97373ad6783e43bd7d01a"
+  },
+  {
+    "path": "source/CalendarPlanner/plugin.json",
+    "bytes": 30,
+    "sha256": "b70f73bf23501ca860c6f13f3f2bc4b6eac8e47c7dad8673943cfe1a1700dd61"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/CoreChecks.cs",
+    "bytes": 17070,
+    "sha256": "a78867f1a428bee2c72b0eb357d459070796a87559d4f1ce38486fc57709b660"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/CoreChecks.csproj",
+    "bytes": 611,
+    "sha256": "a4660e4c42c1685da6189b6175ed23cbe6a40dfc4957efbd125df9a3e5cbeb9b"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/Directory.Build.props",
+    "bytes": 224,
+    "sha256": "f3385f559570a96d0aae81d01be86dd44a181d80656c6c6cc6407f5a08df2764"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/LiveChecks.cs",
+    "bytes": 15925,
+    "sha256": "49cba636414e0e83c3b0bcc00648b88d1622b4fea1d8d2f471a43a3ebb61efab"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/LiveChecks.csproj",
+    "bytes": 990,
+    "sha256": "cc91ad01ddde71f340a9f57db7eaaf28a5d98b4bebc23bd9b88c4c7ac4b8ec2f"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/PackageChecks.cs",
+    "bytes": 5066,
+    "sha256": "6bb39fe8cfaecdc829c83ea31ef1f624de7351c49222e2583151214f4520b6fe"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/PackageChecks.csproj",
+    "bytes": 334,
+    "sha256": "fced8903c083bfce50086a43c19f2d9576459fdc3fdb0e8f3a31234a4fc97332"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/ProductivityChecks.cs",
+    "bytes": 13507,
+    "sha256": "49bd240cdc5079ee7a9e1d717d2860ea6216c28b661007e363de153eb2381dca"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/ProductivityChecks.csproj",
+    "bytes": 416,
+    "sha256": "c2650bf39b3df3dccf92854dfe4b1836838838dabec93c740b2c4854a470f2e8"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/README.md",
+    "bytes": 2210,
+    "sha256": "30f34879ebab44a5989f61ba31aba99a158869e8c32c2a1ef706b3731f2726b6"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/UiChecks.cs",
+    "bytes": 61723,
+    "sha256": "bd280cdbece94dc52f0a7a1c11de4b3c5fcaba0bcbdc724fcbd2b84b27128b15"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/UiChecks.csproj",
+    "bytes": 2509,
+    "sha256": "e928121317e56d527372de25877948a7b533b99a15694c8d8073fb0286ac0230"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/reference/host-current/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/reference/host-current/Plugin/LiveWindowApi.cs",
+    "bytes": 9343,
+    "sha256": "109fef2a91a6664b71db7bb4f0d9df17a38f109f3f64e4def26216bce3dfd426"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/reference/host-current/Plugin/PluginApi.cs",
+    "bytes": 16059,
+    "sha256": "3b0e50160896cfaa40ecd7d53f8d7c48529e20756c9fa643fd2b9097949194bc"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/reference/host-current/Plugin/PluginHost.cs",
+    "bytes": 39228,
+    "sha256": "806566108140b2292731b6b030c07a908f1be6c9826d9dbf2d195225aedb40c7"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/reference/host-current/README.md",
+    "bytes": 384,
+    "sha256": "18d2b64bbbcb8b55ff566b0672ad1d5417be9e76157905d10072e02d7bfc777b"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/reference/host-current/Render/Renderer.Plugin.cs",
+    "bytes": 60827,
+    "sha256": "25bb1a574330f496ed818352b6945ed28cfb9612fd3dcf60458f8ced819608ea"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/reference/host-current/SHA256SUMS.txt",
+    "bytes": 505,
+    "sha256": "a061f8a2dd1181d36f1a779cbbf43e68f32b93fdfcd167f654aa8bba6733cfff"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/build-1.7.0.log",
+    "bytes": 6373,
+    "sha256": "0520e9050696944ebfa5ff3fc24144b56630596c90d605eb8f6e816dd05a582a"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/build171.log",
+    "bytes": 6373,
+    "sha256": "9606d2ba1ce4e7fd3c15c481a22836247383fbb3cb769ce2f8e2d897c95c0907"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/core-final.log",
+    "bytes": 4214,
+    "sha256": "4a72991ef062416e170d9a4203c0d3d432bd62883ebdfed599852e16025fb734"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/core171.log",
+    "bytes": 4214,
+    "sha256": "4a72991ef062416e170d9a4203c0d3d432bd62883ebdfed599852e16025fb734"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/entry-1.7.0.log",
+    "bytes": 259,
+    "sha256": "803c70592d55d549f578d361ff7c83a5d3f8c358d3b2c5c2a8fe014527191857"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/entry171.log",
+    "bytes": 259,
+    "sha256": "fdbfd1fb552c165abf431a4f4431d06b55af68ad6f6f87ebacbb1210792d8851"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/live-final.log",
+    "bytes": 2752,
+    "sha256": "c1960d40941aa8fc084e572a51ec1f74ed44544d660ac0c19d0897feff39df9e"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/live171.log",
+    "bytes": 2885,
+    "sha256": "1e5cd664658024e50f0f3b25d172b6c9593cca049817fc0d1380c85fb0e7eb3a"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/package-audit-1.7.0.txt",
+    "bytes": 512,
+    "sha256": "7df0fe7dbb02335c027dd49ca8e65f4f57d239fd94b9209c9c7000ec237fb52f"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/package-audit-1.7.1.txt",
+    "bytes": 512,
+    "sha256": "7d8e4491d6666c1f976894eaf9cdc7e29c420781ef623886017408d2e7795175"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/package-audit-1.7.2.txt",
+    "bytes": 512,
+    "sha256": "5b407e9bb44d52abc25c06a48ea2a390191c498ca583e5de3e63b90d1bc35598"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/package-audit-1.7.3.txt",
+    "bytes": 512,
+    "sha256": "58db6379442dbf08ada1277fbdf46d3afb28dcb4a2d20db40edee7db5fb04cb1"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/perf171.log",
+    "bytes": 1834,
+    "sha256": "bee3657b553ae784960cdcefeb2708109a6e1cc489539202aa015f3887824bb7"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/performance-1.6.9.json",
+    "bytes": 1090,
+    "sha256": "89189a74b5a7f0a81fee180713572d378dbf30c8e5fd98b9433626a427b72243"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/performance-1.7.0.json",
+    "bytes": 1180,
+    "sha256": "d7ff27c1e179311bbecf40b80cdae3e2dd63479aaff5e0241137a0ffc8d64d70"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/performance-checks.log",
+    "bytes": 1725,
+    "sha256": "021055369e794322a3847b463bc9015a4e941f4696908423e6b931a5cefa7270"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/summary-1.7.0.json",
+    "bytes": 637,
+    "sha256": "986610b8c80c2cb01c7e8d0460c643b50a44536e9658ba6f78f6b8685250cac2"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/summary-1.7.1.json",
+    "bytes": 175,
+    "sha256": "a532e642490ad45b15c712e2b6ee2ece9a838b186d3ffaaec6c0528b46821cf7"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/summary-1.7.2.json",
+    "bytes": 301,
+    "sha256": "ac8f150df00221f13e496f62d86ca83899a53d5a913088f0b78d0988275198cc"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/theme-dark.png",
+    "bytes": 67267,
+    "sha256": "45f81ee6ac53a06e0c281d3827e56e2c15f5993f5c3a4299882b76247a9f8972"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/theme-light.png",
+    "bytes": 65006,
+    "sha256": "75d6c1ea979404822076fe75d74d62566f624ab5e85857c4400dc6e55b4fc846"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/theme172-build.log",
+    "bytes": 6813,
+    "sha256": "61a36eec3cf6ed389893faff3433eb44dec0595a8ca53b96c149edbd301967cd"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/theme172-core.log",
+    "bytes": 4214,
+    "sha256": "4a72991ef062416e170d9a4203c0d3d432bd62883ebdfed599852e16025fb734"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/theme172-entry.log",
+    "bytes": 88,
+    "sha256": "78498101e42a6313639dd1d6cd5f7271eba186e5df184907399f15b86ea115c8"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/theme172-legacy-ui.log",
+    "bytes": 5585,
+    "sha256": "b78bbc529b16fdba3ac15e2ad5b84cd99de3e0b3ebf328ad84739602220e4e98"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/theme172-live.log",
+    "bytes": 2885,
+    "sha256": "1e5cd664658024e50f0f3b25d172b6c9593cca049817fc0d1380c85fb0e7eb3a"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/theme172-performance.log",
+    "bytes": 1834,
+    "sha256": "bee3657b553ae784960cdcefeb2708109a6e1cc489539202aa015f3887824bb7"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/theme172-tools.log",
+    "bytes": 3477,
+    "sha256": "0446aaab0c6d7413afde014b1877b4e9b7e003bf0f81c8472a0e0d4bd6c42497"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/theme172-ui.log",
+    "bytes": 5585,
+    "sha256": "b78bbc529b16fdba3ac15e2ad5b84cd99de3e0b3ebf328ad84739602220e4e98"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/theme173-build.log",
+    "bytes": 6813,
+    "sha256": "589ab4f18e8a63d573f30b1c7a77986bc845eadbb4a95bf7e825b81a1493e73c"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/theme173-core.log",
+    "bytes": 4214,
+    "sha256": "4a72991ef062416e170d9a4203c0d3d432bd62883ebdfed599852e16025fb734"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/theme173-entry.log",
+    "bytes": 88,
+    "sha256": "38ba0db109c7a4b25e344d0c48b6027d7994ae4c1e2aa2e05bf55b51bd6a6631"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/theme173-live.log",
+    "bytes": 2885,
+    "sha256": "1e5cd664658024e50f0f3b25d172b6c9593cca049817fc0d1380c85fb0e7eb3a"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/theme173-performance.log",
+    "bytes": 1834,
+    "sha256": "bee3657b553ae784960cdcefeb2708109a6e1cc489539202aa015f3887824bb7"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/theme173-tools.log",
+    "bytes": 3477,
+    "sha256": "0446aaab0c6d7413afde014b1877b4e9b7e003bf0f81c8472a0e0d4bd6c42497"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/theme173-ui.log",
+    "bytes": 6038,
+    "sha256": "2fc8cb04faa9b3ae84ff2de4382e4b7930b5c1600fcc0f9c75d717e94c0356b7"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/tools-final.log",
+    "bytes": 3477,
+    "sha256": "0446aaab0c6d7413afde014b1877b4e9b7e003bf0f81c8472a0e0d4bd6c42497"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/tools171.log",
+    "bytes": 3477,
+    "sha256": "0446aaab0c6d7413afde014b1877b4e9b7e003bf0f81c8472a0e0d4bd6c42497"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/ui-final.log",
+    "bytes": 4643,
+    "sha256": "67981aaa4377eca1a25d5f186cfca4b8e4a27014a0a19c73f241d373820f9e30"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/ui171.log",
+    "bytes": 4697,
+    "sha256": "c0134f025576ffe83850a2a4916e0ace0d50ed39d062496374abaa3095d50118"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/warning-dark.png",
+    "bytes": 11547,
+    "sha256": "506e2cf2a9ecd15f2bd3f272e3d7abaceb34ef36d7b4990ac06d65e8e4e26a31"
+  },
+  {
+    "path": "source/CalendarPlanner/tests/results/warning-light.png",
+    "bytes": 10933,
+    "sha256": "10258293abeebc0ab5c869473ad5361526a0ddb8a3662a852e744bb0ca6db49b"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/README.md",
+    "bytes": 433,
+    "sha256": "8aa97221ddca4294efaef031a19edcb171ceadf6c4ad62e775ecfe9b786fe2b4"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/AbstractCulture.cs",
+    "bytes": 2303,
+    "sha256": "b2549976085d568bff3c345bce9c8446dfaaa05548a0a3f475531eaf91259de7"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/AbstractCultureDay.cs",
+    "bytes": 1317,
+    "sha256": "a03446f06197ce5d74ae4693aa95b1b66212db7a756ef32f545dbe9cec84341e"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/AbstractTyme.cs",
+    "bytes": 438,
+    "sha256": "2ac00a6af388c7fb358159e09e2ab59d530eb86d6c35617e7f79816ccb1680f4"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/ICulture.cs",
+    "bytes": 272,
+    "sha256": "285536ba8526aed6116a7960779443164b4d8c44b4874392a840e9730f933c75"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/ITyme.cs",
+    "bytes": 356,
+    "sha256": "cc0c24fd06b5311cd52f4f7643a1cef03bb941bd9a5e0e6b8d9f4d69a3062d83"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/LoopTyme.cs",
+    "bytes": 3548,
+    "sha256": "9356f119d7fa87aa4d40d5636d40b9a557a4b5710b0af4df08b011e98baeb2b5"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/Animal.cs",
+    "bytes": 1859,
+    "sha256": "b03adb2fb5251c27bdc4c139826bc4cb8ddc8787e1497210c51c1adf7f8d9a2e"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/Beast.cs",
+    "bytes": 1594,
+    "sha256": "24748fe86fc60cdd505d116115c6677c55a7b7563ffd30d810301e65f37bfe06"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/Constellation.cs",
+    "bytes": 1549,
+    "sha256": "53b6a8c381081a5e873816300d5ca57e04eef3e937732277646c19a179d56261"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/Direction.cs",
+    "bytes": 2020,
+    "sha256": "560faf70bded8eae2acd5df08a316f052617b65a40df7bab67ac231c850b6b9d"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/Duty.cs",
+    "bytes": 1453,
+    "sha256": "d6251641fc22003dc63a28cdce0a518e2757a22d4be3822a7ef39919473695b4"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/Element.cs",
+    "bytes": 2965,
+    "sha256": "22e6c8b51f39b53ea5137d59a41b44929a62dac8b96a3f935fd9e9200fd4f285"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/God.cs",
+    "bytes": 21731,
+    "sha256": "19b1116e17e405b06f5e258d9f45745f414f0ca5a1464610bad49f30caf38ec0"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/KitchenGodSteed.cs",
+    "bytes": 3842,
+    "sha256": "d3c1c0226a2a33cae37ffdef0985732b3ca8773fec35bf0edb829b6b5f16cdcb"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/Land.cs",
+    "bytes": 1657,
+    "sha256": "af45cd71a1992fb1ef6b4502cd99be48e88b506cf6733e11d47366f88b372569"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/Luck.cs",
+    "bytes": 1371,
+    "sha256": "55abe899528e68d86092806b58f19bbaf4ecf5fac33b897609a4d7e1f82e9ad3"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/Phase.cs",
+    "bytes": 4482,
+    "sha256": "31741b7d55d799b6c104b4b61ddcddca304311a62a9c6e353343b777d021bd49"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/PhaseDay.cs",
+    "bytes": 537,
+    "sha256": "d28a369277aa46cefecf6e54e9936cc65c7414e05f3386d36bdb64087d2f7486"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/Sixty.cs",
+    "bytes": 1405,
+    "sha256": "8d99d6a2d1a8796a06f1db7da2af143d54b83877f7fa701c4e83f322cfc7750a"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/Sound.cs",
+    "bytes": 1767,
+    "sha256": "aa4744d2b35ea0999d1288bfa54055bb8dbaf937823e6de90e9a27a945503481"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/Taboo.cs",
+    "bytes": 46278,
+    "sha256": "58e5d314ae481629ceb1659f7bb7db45c07842ef6669e26ae749a857be8057ec"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/Ten.cs",
+    "bytes": 1403,
+    "sha256": "92130768989b708554759c5ff152af040b179a7d8a5ce4db0bea694c7257661d"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/Terrain.cs",
+    "bytes": 1497,
+    "sha256": "ebb3ac105cc3ef2429ca1efefea26871e636b178d0625262011e70051c0a3e59"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/Twenty.cs",
+    "bytes": 1605,
+    "sha256": "e0038dd9ec086a47e1ae02bfcad632c19c12c98397d916a2120a5267a2d805b3"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/Week.cs",
+    "bytes": 1610,
+    "sha256": "e5a224085fecbb8f5641aa7ad4f37bbf8ee3665cfb2e97c8e41381db13fe725d"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/Zodiac.cs",
+    "bytes": 1659,
+    "sha256": "9d932c64a779670901e9d0ef32064d508a75f64672199dca6ff6de0bab42cd54"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/Zone.cs",
+    "bytes": 1711,
+    "sha256": "0a0749e5bb14848517e72ea1b41680aa9b2e8b5a194bdef2eaec2c90001964da"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/dog/Dog.cs",
+    "bytes": 1383,
+    "sha256": "a7575b5ed80bbcfffde272f6bbbdf7b75160276ba9acd88c9294f1ba2cdfabea"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/dog/DogDay.cs",
+    "bytes": 517,
+    "sha256": "60c467b2d2789a694574870d453a0679cf253bfde7dd59bde85f81ac801d2e16"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/fetus/FetusDay.cs",
+    "bytes": 3229,
+    "sha256": "baee8b65ab0c607299b1d315207db46d59d136cbad97f7d03a32f52d0c6fd6fb"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/fetus/FetusEarthBranch.cs",
+    "bytes": 1261,
+    "sha256": "a9511bda598c9e042b44e42e59e7d1e508ff9718fdff7945a91e0af91691961f"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/fetus/FetusHeavenStem.cs",
+    "bytes": 1261,
+    "sha256": "c510df9904e2f385497b8d0260037f5940e14dc1a6715e74846eee39aa660d5e"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/fetus/FetusMonth.cs",
+    "bytes": 1390,
+    "sha256": "288b2ecf25c7547d5db7da98439eeec526c8f694a1aff04e6969c431017d9326"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/nine/Nine.cs",
+    "bytes": 1452,
+    "sha256": "8b3c74dbb19c4604a6b1a30be6c835946fa330920c58ab82cadb09bc9ae2fea1"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/nine/NineDay.cs",
+    "bytes": 530,
+    "sha256": "9d98db876d1f5d575556df42733fab11ba71fd4d18f673134293043cad8f1d22"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/pengzu/FetusHeavenStem.cs",
+    "bytes": 1776,
+    "sha256": "9d6132b93662c1fc4ad113b1e4427cdb3f64aa565b4aaf1dd2db8628877f9ac1"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/pengzu/PengZu.cs",
+    "bytes": 1342,
+    "sha256": "b641c527972e18ffff55b06cdb6c223d7ff2e90bc71db5011f6380c9c0ae2d1a"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/pengzu/PengZuEarthBranch.cs",
+    "bytes": 1840,
+    "sha256": "a714bac474d4ab75a6963bb115e8a64f567d145cf2878c3652ca0243ff25eb10"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/phenology/Phenology.cs",
+    "bytes": 3567,
+    "sha256": "dd7f4ec88edbecd57fcc19f795b9c775935bce3e262e8dca5ee5211f6bb64da1"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/phenology/PhenologyDay.cs",
+    "bytes": 577,
+    "sha256": "6eb9ff37c07d0d3e2b2167127a3af0d82c7cfb0b78d79a8f7e89fe520db45aac"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/phenology/ThreePhenology.cs",
+    "bytes": 1477,
+    "sha256": "fd9b6526d83b992978a0d2d85bad63536d1f918f1f57d80b5958e17a1195afce"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/plumrain/PlumRain.cs",
+    "bytes": 1418,
+    "sha256": "85310e04e863c015e5542fc3874ae9ad5d3c6fb3f8f3870c9c43a874326733f0"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/plumrain/PlumRainDay.cs",
+    "bytes": 822,
+    "sha256": "3358da188ad5aff88cccbc269cbc28a0f7eee3989a28ebd60ace373e35bc1384"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/ren/MinorRen.cs",
+    "bytes": 1819,
+    "sha256": "4d940ced52217a1bb9a1e839adbd3c62b4225336cdd4d5df2545c57e37b6826f"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/star/nine/Dipper.cs",
+    "bytes": 1485,
+    "sha256": "6cff88aafa2a2a3bcc4fec7fc8e6c0208d7e576a54c193ae02c7261944b8c672"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/star/nine/NineStar.cs",
+    "bytes": 2391,
+    "sha256": "aec55313fb41788249e8057b6a13593aa40462048060945d5ff1a64a4fea384f"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/star/seven/SevenStar.cs",
+    "bytes": 1644,
+    "sha256": "11a6627185c4841d26182b95f4b96a91d99d037af6d799db66d336308718d071"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/star/six/SixStar.cs",
+    "bytes": 1471,
+    "sha256": "a17254fb496a73f1bf7b64dc80079927b3ad4f990da940f004322933baf03f5f"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/star/ten/TenStar.cs",
+    "bytes": 1490,
+    "sha256": "b2f44e819f22e81c8997ad7548d914498090ce9b4641e97c5c8ca282a854217d"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/star/twelve/Ecliptic.cs",
+    "bytes": 1549,
+    "sha256": "084002b8b25bef26061b49f752c7f33f9bcca4e46705c1e55065c8de41a3a7ab"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/star/twelve/TwelveStar.cs",
+    "bytes": 1747,
+    "sha256": "b2c919e182b8826b0727ceb4b621b8fa38fd4e1df704648aa1c1dd5a3826e918"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/culture/star/twentyeight/TwentyEightStar.cs",
+    "bytes": 2615,
+    "sha256": "06b09344b512a20446d63bb324ff1fa371b2d406734196d09e74f4a29b5326f6"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/eightchar/ChildLimit.cs",
+    "bytes": 4502,
+    "sha256": "b531871d17298e46c4d92412663f54940a2dd5dc5e6e8442135dc5cd50866b23"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/eightchar/ChildLimitInfo.cs",
+    "bytes": 1876,
+    "sha256": "85f99c8793a02838accde9095e1e988a8878a4c85a034a95644651960d7705c2"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/eightchar/DecadeFortune.cs",
+    "bytes": 3057,
+    "sha256": "1b9901b2f420d290b55bf61b1501bef60ea25dda50f319e620311f08e6a13430"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/eightchar/EightChar.cs",
+    "bytes": 6146,
+    "sha256": "488d156caba85bfad8df90b3eb9ef9aba72b7b10bee7897b77cfa7a66b868014"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/eightchar/Fortune.cs",
+    "bytes": 2303,
+    "sha256": "1b2183021cd7fc82e248074498cf82f0488f88f818ddcd673ac0b2811e8a638f"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/eightchar/provider/IChildLimitProvider.cs",
+    "bytes": 483,
+    "sha256": "c89278b177f44c73c1d9c2f69c55bcc64d66a28988dfd505bff4de59580fc25c"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/eightchar/provider/IEightCharProvider.cs",
+    "bytes": 392,
+    "sha256": "0290706896f79e3c5d194015657cda1aadb20676f43f11b9b6b32a30ad75b885"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/eightchar/provider/impl/AbstractChildLimitProvider.cs",
+    "bytes": 1820,
+    "sha256": "16b3ed068cf392c27d97ce3789940abd1dc484c412f3c32e695123eb0a75b28d"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/eightchar/provider/impl/China95ChildLimitProvider.cs",
+    "bytes": 769,
+    "sha256": "258978f3698bb9ffc7eca0a0568fdb7f8f6aa9e4c0e017a42ccd32de0f77ab60"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/eightchar/provider/impl/DefaultChildLimitProvider.cs",
+    "bytes": 1257,
+    "sha256": "4789c8739e8784fb612c1fa3b41570ebf03870dea93a091264fa1ffd65e3793c"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/eightchar/provider/impl/DefaultEightCharProvider.cs",
+    "bytes": 404,
+    "sha256": "8bbaebffa3e332cf4dc15a260e0587d99bfe032b1e7caa4cec7d37f6eedd3591"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/eightchar/provider/impl/LunarSect1ChildLimitProvider.cs",
+    "bytes": 1479,
+    "sha256": "8d59e1f24b080008946d00c212a4468b847f7e008ddf56df9289bb44f084d85d"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/eightchar/provider/impl/LunarSect2ChildLimitProvider.cs",
+    "bytes": 862,
+    "sha256": "7ef2033af05c3321577b903028a80ad24b236eab4f55c9eada7268bcfbc036fa"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/eightchar/provider/impl/LunarSect2EightCharProvider.cs",
+    "bytes": 501,
+    "sha256": "b660a836d3d6687f6ad018df45e8632b7c84f6308cf9409b0432e7d201a56517"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/enums/EventType.cs",
+    "bytes": 2283,
+    "sha256": "cb8f7790cfe7e0b16530e0272324297c5f07d0237d2eabff6f893a02c27a328b"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/enums/Gender.cs",
+    "bytes": 1762,
+    "sha256": "3f1c5b96673565af65e592822f710ab94e3bf277681dcff024ed5a694b79834a"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/enums/HideHeavenStemType.cs",
+    "bytes": 2153,
+    "sha256": "bfbeb4eda3e1f45c0f6fc9a20a2c6d68ba58c9c8b4e1a3e189f6a8d1f5e1dce5"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/enums/Side.cs",
+    "bytes": 1719,
+    "sha256": "788d94c8c2d5adf58cbbb94f8fe95046054716cb8db90c29f0b39b786c8cc5d5"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/enums/YinYang.cs",
+    "bytes": 1773,
+    "sha256": "11c0cbaa86181f1654d1b0bbaeab7f15e0a8fe6a9dc039a27b2c85a6c349f729"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/evt/Event.cs",
+    "bytes": 9965,
+    "sha256": "50a635c6011f2e13469255ee54a774e58adf5a75571efbaff5e5096510dcee00"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/evt/EventBuilder.cs",
+    "bytes": 6151,
+    "sha256": "ba154a1c00d2da4483d30717b4a7afd4d9a6fb04464262bfd08ac38bc1695f00"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/evt/EventManager.cs",
+    "bytes": 2944,
+    "sha256": "640541e3ed283ef83aef14658073caee49a7feb03fbfa70910c8dcc320590a1f"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/festival/Abstractestival.cs",
+    "bytes": 1280,
+    "sha256": "a7a567f78be913608886c38724bcd0cc78c52d7e036c6c277897c32fdf24af4f"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/festival/LunarFestival.cs",
+    "bytes": 5197,
+    "sha256": "415a6f8b260a5c931274d83cac0f6302729e4a4926ad9e6d28b40f1e1966009a"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/festival/SolarFestival.cs",
+    "bytes": 3034,
+    "sha256": "cb5587121f8cf8307b3bb2403fb806dbc54ec1ba69ae22754f9ff62f863a1765"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/hijri/HijriDay.cs",
+    "bytes": 4460,
+    "sha256": "ecd7d121c170fdede9f1ea123080d4f98d4352d5e3594942b54d713fd65a53b0"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/hijri/HijriMonth.cs",
+    "bytes": 3844,
+    "sha256": "ad66265c533c6126033501173c259f0deb7ab0b7aee38c517b90987f537fab2d"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/hijri/HijriYear.cs",
+    "bytes": 2829,
+    "sha256": "ad6f7df571997c954e0f763435cac9650f747aa966806bb99747bea1dbe7a404"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/holiday/LegalHoliday.cs",
+    "bytes": 16585,
+    "sha256": "757bf86a0892835528297a591878195d5a8d7a96ad90ca2156a1400c11a894c8"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/jd/JulianDay.cs",
+    "bytes": 4193,
+    "sha256": "f626d7513aa1ffbca9d10b79b3084c61b2ccafe8b360da5a2d0a7bf1c67a07e9"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/lunar/LunarDay.cs",
+    "bytes": 9256,
+    "sha256": "939b527cea4d44317df60abb39be6a9d118b1a35da28da1c4c525d1e60d5ec56"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/lunar/LunarHour.cs",
+    "bytes": 8625,
+    "sha256": "e9c07e7a1484db22fe204a82cf8d9856c2730a0bfe132b13118b34d464a1c167"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/lunar/LunarMonth.cs",
+    "bytes": 9220,
+    "sha256": "b3072012757244cad47d8da97abe2b408a9de2ecafac3f8cc699971b98915214"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/lunar/LunarSeason.cs",
+    "bytes": 1543,
+    "sha256": "d66ea27585ecf038cfe53143661e07b2be8ae55ce9c3b9ea9f645a39d932e6da"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/lunar/LunarWeek.cs",
+    "bytes": 5064,
+    "sha256": "6c051156309648f595a233d791362e39db213df9ef9f0f1b4342349aae3e3087"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/lunar/LunarYear.cs",
+    "bytes": 12872,
+    "sha256": "8f22da645fc4bbb2df763ec9b3ecd73cca2869c20b00385485076a863eaf2a9e"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/rabbyung/RabByungDay.cs",
+    "bytes": 6032,
+    "sha256": "3e69935b8f52929f84c2da577a2543e0d205c00894c2efe1e51933cb3ea5f61f"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/rabbyung/RabByungElement.cs",
+    "bytes": 2376,
+    "sha256": "7bc42289f66d57b71ed6d39a1c8b53356df5479dc67e9a81ce9dd849c9737d6e"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/rabbyung/RabByungMonth.cs",
+    "bytes": 11467,
+    "sha256": "b1b8f199fb62f65575201f69814fb08fee2a8a61f62960cb0c80eaaa9063ae3f"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/rabbyung/RabByungYear.cs",
+    "bytes": 7133,
+    "sha256": "380d6ad7ddb5f317c47db1922239510ca79412bf524971cdb20234b52649d262"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/sixtycycle/EarthBranch.cs",
+    "bytes": 5475,
+    "sha256": "5290820c4646db38713bca754799d01c18fdd71f3e4ca10473504bbee27a7b29"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/sixtycycle/HeavenStem.cs",
+    "bytes": 5495,
+    "sha256": "8aa56e16f97223ef40911397c6bb90b53a12f1183addd6983028faf2f8a19d79"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/sixtycycle/HideHeavenStem.cs",
+    "bytes": 1675,
+    "sha256": "171c73023b8b1ad0a9639055b4ab95d669be19da03a5914fb6dd7202a79582da"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/sixtycycle/HideHeavenStemDay.cs",
+    "bytes": 1176,
+    "sha256": "f1249d9fc59349dcbc7253f44a394f3e5b24ba10033d25eaf8ad6822a7257d2a"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/sixtycycle/SixtyCycle.cs",
+    "bytes": 3327,
+    "sha256": "a763b8ecb38d61abb20a4b9dd624e3505af857e1869e71ee318e688d844d12b6"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/sixtycycle/SixtyCycleDay.cs",
+    "bytes": 5323,
+    "sha256": "ebc8357c3f9adad24270836a5ed3483b2c246b092aae41f1f4504ee69c473ee3"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/sixtycycle/SixtyCycleHour.cs",
+    "bytes": 5400,
+    "sha256": "34a3b54e82db5ebb91d75e4912fb0730c33cea9e9575a2451bd0b594b4e0a0c9"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/sixtycycle/SixtyCycleMonth.cs",
+    "bytes": 3831,
+    "sha256": "67bd258e4f4d81098bafeb9f6915e71f9ca678e12cbc2a9bd38fdcfdec3aebe6"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/sixtycycle/SixtyCycleYear.cs",
+    "bytes": 2980,
+    "sha256": "4196b00700c5dc43a76ca26ff7528db484c4bd360c67f5197a012549317f14a6"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/sixtycycle/ThreePillars.cs",
+    "bytes": 3592,
+    "sha256": "a2e2aedf4e5b13f251ddbac797963434243cb8f495bf345575c4f56942e0589c"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/solar/SolarDay.cs",
+    "bytes": 15839,
+    "sha256": "a848c3582aafe80909e736913650e085d11e83a532874756efb01ed29728b266"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/solar/SolarHalfYear.cs",
+    "bytes": 3517,
+    "sha256": "eb3f2627e5aee16180abdd1be74ae7a7ec8c1dff3dfd702a6886e0585f158234"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/solar/SolarMonth.cs",
+    "bytes": 5108,
+    "sha256": "e04a4c22c143512e8c58a53eaf2eeb28d8cea6e5cc6e98a1a6e10899306209c9"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/solar/SolarSeason.cs",
+    "bytes": 3091,
+    "sha256": "ba25b85e8279ab5e1f5e473f91277f37bfdc4af26b9f42185527726531a4fbcf"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/solar/SolarTerm.cs",
+    "bytes": 3869,
+    "sha256": "36f71030d9cdc232bb1ed6a2aa69c8a913868c6546b2d854a8e1135b0840e198"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/solar/SolarTermDay.cs",
+    "bytes": 571,
+    "sha256": "3033821d66ad6137eb3a49ecb4722f9ed4198b98cd779856bb83194a9293a7b2"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/solar/SolarTime.cs",
+    "bytes": 7696,
+    "sha256": "ffbe77b6095876fc0407f76fe33a71c9c8713a56cae549a60578dbc352602fd6"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/solar/SolarWeek.cs",
+    "bytes": 5577,
+    "sha256": "063ef5f08c8f12ceec74a991af99339bd25517a826221ddd03a203f3b8afcfa4"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/solar/SolarYear.cs",
+    "bytes": 3799,
+    "sha256": "d8e64cb0f3c67fd188483abdf0fa68a94bf3495f4f0daed99a6c9116d1824ceb"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/unit/DayUnit.cs",
+    "bytes": 254,
+    "sha256": "c0c73b6f1eed2c761a3c06c35299805f2768e394ad17fe6f824a714a63aa05e6"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/unit/MonthUnit.cs",
+    "bytes": 257,
+    "sha256": "2130d68cf1cfc462e1bd392d11713422c7579533ef11f1b9ea8ce7f84811e79b"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/unit/SecondUnit.cs",
+    "bytes": 1297,
+    "sha256": "41a60a724b50baffdbd8aade159d352c1ad06a6a8019979f2dd02ad344fcb296"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/unit/WeekUnit.cs",
+    "bytes": 1300,
+    "sha256": "0b2f08be970933a74e6b8c84ca720362fdb959cbca22966f969914d75fb2b262"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/unit/YearUnit.cs",
+    "bytes": 259,
+    "sha256": "86265370d3798ef484624a4bf7cbd19ab9b694cbfefa67b800cf01d70ea6748b"
+  },
+  {
+    "path": "source/CalendarPlanner/third_party/tyme/util/ShouXingUtil.cs",
+    "bytes": 78163,
+    "sha256": "ee0d906aa54cdb18ec1891cfbf257405e5af17a0d20b790259292256cb6b3bba"
+  },
+  {
+    "path": "source/OneSaying/OneSaying.csproj",
+    "bytes": 2841,
+    "sha256": "1748350da814af2ad7a85008830d025b9e710a3b68a4672d799b958d78efa398"
+  },
+  {
+    "path": "source/OneSaying/OneSayingDetailPage.cs",
+    "bytes": 14498,
+    "sha256": "5f0e10dc813f9205118ca7bf0d4482b859239703d6bfae4877d2051ea13fe97e"
+  },
+  {
+    "path": "source/OneSaying/OneSayingPlugin.cs",
+    "bytes": 33686,
+    "sha256": "2e91b34b9b4f742d2f5fb8cc98910fd4a31917cf5f3cebfe7ca9490c5458054c"
+  },
+  {
+    "path": "source/OneSaying/OneSayingSettingsWindow.cs",
+    "bytes": 16305,
+    "sha256": "be6586f421bbbdc7865116b17d72e4e56052ffe40b526337a2f4eee66128b2f6"
+  },
+  {
+    "path": "source/OneSaying/OneSayingWidget.cs",
+    "bytes": 19285,
+    "sha256": "15a7d8e536bc9c9f1b9ece4dff15144a46ba522a26b08d708f972446d9137b84"
+  },
+  {
+    "path": "source/OneSaying/PluginFont.cs",
+    "bytes": 3050,
+    "sha256": "171f3fc1063e36784815f9f6458caf62ad6a18d18f3e52069af97320c7feaa48"
+  },
+  {
+    "path": "source/OneSaying/SayingApiClient.cs",
+    "bytes": 23741,
+    "sha256": "cf36587769c90d9bc82e3ee52d12b6ebde47be40b32332ff77f0771b0cb018de"
+  },
+  {
+    "path": "source/OneSaying/StartupNoticeCoordinator.cs",
+    "bytes": 1183,
+    "sha256": "55b9c3b716c698e57ceea62acfcb51bbcbc9f2db070c195915e8d8205d2c149d"
+  },
+  {
+    "path": "source/OneSaying/TextUtil.cs",
+    "bytes": 2541,
+    "sha256": "2cf864368b1b106ae81271000b8bcfdd8e284851e68b65edf20ffb22131a56dc"
+  },
+  {
+    "path": "source/OneSaying/bin/Release/net10.0-windows10.0.19041.0/OneSaying.deps.json",
+    "bytes": 1039,
+    "sha256": "a775b455d20722b4fbed9fb1d4f515a56bf5903ba4dfe0052876fbffecc9dd85"
+  },
+  {
+    "path": "source/OneSaying/bin/Release/net10.0-windows10.0.19041.0/OneSaying.dll",
+    "bytes": 60928,
+    "sha256": "8a911907eda0b218020c10da47ac1da00418b7a1135d9a3dc6bc04e7027fb36e"
+  },
+  {
+    "path": "source/OneSaying/bin/Release/net10.0-windows10.0.19041.0/OneSaying.pdb",
+    "bytes": 27416,
+    "sha256": "7e1390f96d5bb0332d4150040f1b4990499db6022023e1c88f5258b4d84b1eb0"
+  },
+  {
+    "path": "source/OneSaying/build.ps1",
+    "bytes": 3676,
+    "sha256": "13ff0f2ef478a1a4003f9a7d24d218a0834bcaa16a2a3256de517736b890e6da"
+  },
+  {
+    "path": "source/OneSaying/build_out.log",
+    "bytes": 200,
+    "sha256": "c05e9c8300cb9ea41e749fc68fd16fc17e3b781c1d6768866759e5355fea3d56"
+  },
+  {
+    "path": "source/OneSaying/obj/OneSaying.csproj.nuget.dgspec.json",
+    "bytes": 22587,
+    "sha256": "e591b6e1dbe3db8786c3db79b9c69ed7185949c1c804979cb06ec3bb4e733ccf"
+  },
+  {
+    "path": "source/OneSaying/obj/OneSaying.csproj.nuget.g.props",
+    "bytes": 1094,
+    "sha256": "eb34653eeb58499974efd0d586fbf93da74e67d6f8c12b59572613bcae282496"
+  },
+  {
+    "path": "source/OneSaying/obj/OneSaying.csproj.nuget.g.targets",
+    "bytes": 149,
+    "sha256": "b14461e0cb1be3f77fcf9fe2fdd62889325ca92523d0f606980ed59eb5c4aa1c"
+  },
+  {
+    "path": "source/OneSaying/obj/Release/net10.0-windows10.0.19041.0/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs",
+    "bytes": 196,
+    "sha256": "f79c1ad9a9fc76110b3655f5bfb5ff4e3168e9addceff05b937c0796f0ec34eb"
+  },
+  {
+    "path": "source/OneSaying/obj/Release/net10.0-windows10.0.19041.0/OneSaying.AssemblyInfo.cs",
+    "bytes": 1553,
+    "sha256": "34de4c69ffce6c33330ca4f1d21ac1ad40e2d9d94318a957e4b6b52a0e229e24"
+  },
+  {
+    "path": "source/OneSaying/obj/Release/net10.0-windows10.0.19041.0/OneSaying.AssemblyInfoInputs.cache",
+    "bytes": 65,
+    "sha256": "06ade4a8badd8c78a3a565ebf605453890683892d43c0e308761fb064bac1519"
+  },
+  {
+    "path": "source/OneSaying/obj/Release/net10.0-windows10.0.19041.0/OneSaying.GeneratedMSBuildEditorConfig.editorconfig",
+    "bytes": 1503,
+    "sha256": "1f9b5aeb2d4360184b38f265f539857da6b78941972e55cb2e91a459e1d4ded3"
+  },
+  {
+    "path": "source/OneSaying/obj/Release/net10.0-windows10.0.19041.0/OneSaying.GlobalUsings.g.cs",
+    "bytes": 241,
+    "sha256": "7ec8a19f8073eeab9675baf37f04dc701e4305a13ab35ced94b003d8e5a80aad"
+  },
+  {
+    "path": "source/OneSaying/obj/Release/net10.0-windows10.0.19041.0/OneSaying.assets.cache",
+    "bytes": 143,
+    "sha256": "e7de6be9a3a426ba8aadbc17e22188f4e83f85db4f6e4d10e4cc7d37301091fe"
+  },
+  {
+    "path": "source/OneSaying/obj/Release/net10.0-windows10.0.19041.0/OneSaying.csproj.AssemblyReference.cache",
+    "bytes": 8668,
+    "sha256": "717d9e523682277d0930b57cbf11ced34e1aa97aefc5159183392414436f2909"
+  },
+  {
+    "path": "source/OneSaying/obj/Release/net10.0-windows10.0.19041.0/OneSaying.csproj.CoreCompileInputs.cache",
+    "bytes": 65,
+    "sha256": "b0e77d3ccfffaa1aad18012a5ee30fce7ccfc9c4e5a9a6aa22f9b5a7ac952446"
+  },
+  {
+    "path": "source/OneSaying/obj/Release/net10.0-windows10.0.19041.0/OneSaying.csproj.FileListAbsolute.txt",
+    "bytes": 1450,
+    "sha256": "be95d48d5ed8d3a56ae24984ead3ae87a6711eb59836426a8794a1100de6ea85"
+  },
+  {
+    "path": "source/OneSaying/obj/Release/net10.0-windows10.0.19041.0/OneSaying.dll",
+    "bytes": 60928,
+    "sha256": "8a911907eda0b218020c10da47ac1da00418b7a1135d9a3dc6bc04e7027fb36e"
+  },
+  {
+    "path": "source/OneSaying/obj/Release/net10.0-windows10.0.19041.0/OneSaying.pdb",
+    "bytes": 27416,
+    "sha256": "7e1390f96d5bb0332d4150040f1b4990499db6022023e1c88f5258b4d84b1eb0"
+  },
+  {
+    "path": "source/OneSaying/obj/Release/net10.0-windows10.0.19041.0/ref/OneSaying.dll",
+    "bytes": 15360,
+    "sha256": "ddc4b9591632094ac147c558fa47a5f7ebed7e75e01347391bf761ddea865a1d"
+  },
+  {
+    "path": "source/OneSaying/obj/Release/net10.0-windows10.0.19041.0/refint/OneSaying.dll",
+    "bytes": 15360,
+    "sha256": "ddc4b9591632094ac147c558fa47a5f7ebed7e75e01347391bf761ddea865a1d"
+  },
+  {
+    "path": "source/OneSaying/obj/project.assets.json",
+    "bytes": 21885,
+    "sha256": "5fa08e402d392d0a9f19c191313bf8f36e01607fa9bb5b4d9c94c885501d9296"
+  },
+  {
+    "path": "source/OneSaying/obj/project.nuget.cache",
+    "bytes": 463,
+    "sha256": "ff90d7740ce346626aa9dcc330a30548c92464059e10f0ca57daf3b00ec66a03"
+  },
+  {
+    "path": "source/OneSaying/plugin.json",
+    "bytes": 128,
+    "sha256": "e42294ee31c3f5590926f26343c78a245296c3b39325d185b038746daf352c52"
+  },
+  {
+    "path": "source/OneSaying/publish/OneSaying.dll",
+    "bytes": 60928,
+    "sha256": "8a911907eda0b218020c10da47ac1da00418b7a1135d9a3dc6bc04e7027fb36e"
+  },
+  {
+    "path": "source/OneSaying/publish/plugin.json",
+    "bytes": 128,
+    "sha256": "e42294ee31c3f5590926f26343c78a245296c3b39325d185b038746daf352c52"
+  },
+  {
+    "path": "source/weather/MSP-接入文档.md",
+    "bytes": 5810,
+    "sha256": "e0593e45747a26f8f86f9ba93c0737a0914ddcd4dc268d6602031e6411480ba5"
+  },
+  {
+    "path": "source/weather/PluginFont.cs",
+    "bytes": 3047,
+    "sha256": "2a3a7f349e8113650febb2899125eca58b7d861db7b3d9d55df3c28a78d94f18"
+  },
+  {
+    "path": "source/weather/StartupNoticeCoordinator.cs",
+    "bytes": 1181,
+    "sha256": "2849a9f3a258979689e72806e067dee862d53da04d2a29c7b665bb68d71a7fae"
+  },
+  {
+    "path": "source/weather/TextUtil.cs",
+    "bytes": 2879,
+    "sha256": "4906a81cb75ba515f3d5fdf091d3f7684f194817e4ae477af96fd5e3fe7790af"
+  },
+  {
+    "path": "source/weather/Weather.csproj",
+    "bytes": 2869,
+    "sha256": "90467efc81ba18227e71c44972b45aa0a6dea0b50fa299267bc361d81b08f863"
+  },
+  {
+    "path": "source/weather/WeatherApiClient.cs",
+    "bytes": 10101,
+    "sha256": "1ba55fb2e5e620e65b220cbb60f85219401684cb20d3df806ff77c615605a259"
+  },
+  {
+    "path": "source/weather/WeatherData.cs",
+    "bytes": 5010,
+    "sha256": "d47970a8829161ca003b223f1dbf7fe9606600c5f55142467d48b68d1efc282d"
+  },
+  {
+    "path": "source/weather/WeatherDetailPage.cs",
+    "bytes": 24389,
+    "sha256": "4929e75fd6b21b035840489ca77e4462fdfa09dd510a00c46ef9399db4fe78a2"
+  },
+  {
+    "path": "source/weather/WeatherIcon.cs",
+    "bytes": 10099,
+    "sha256": "340d8e2742066a6d33a154fed0c276b573daec2cb54cdf663709e1b949f91368"
+  },
+  {
+    "path": "source/weather/WeatherMspSnapshot.cs",
+    "bytes": 1536,
+    "sha256": "c12ff0f8055a34b017d41236a6accddeae9152767ae53dddc96639ce0d7c88cc"
+  },
+  {
+    "path": "source/weather/WeatherPlugin.cs",
+    "bytes": 34383,
+    "sha256": "75d7f22276cd5b6c895727bd3b1d0f74632021f8498f18372c5b658d82a1a964"
+  },
+  {
+    "path": "source/weather/WeatherSettingsWindow.cs",
+    "bytes": 20161,
+    "sha256": "9d456a351ce18bbf47724411c11a194fc9c1062f4341923e0b6e5960a418caa9"
+  },
+  {
+    "path": "source/weather/WeatherWidget.cs",
+    "bytes": 19100,
+    "sha256": "697ff4d0cd487744ca4188ffdf9804c8d3c099628421ab5335e38134bbd17c42"
+  },
+  {
+    "path": "source/weather/bin/Release/net10.0-windows10.0.19041.0/Weather.deps.json",
+    "bytes": 1033,
+    "sha256": "6b6093d343a55cd5883ac4961a5264eb6280c3bfe5b1db5e7cf5ba31807618a6"
+  },
+  {
+    "path": "source/weather/bin/Release/net10.0-windows10.0.19041.0/Weather.dll",
+    "bytes": 86016,
+    "sha256": "1f284cea551326ab6eedb7c3b68aebcec7f87b185caad8df8fb0c0b094c7703f"
+  },
+  {
+    "path": "source/weather/bin/Release/net10.0-windows10.0.19041.0/Weather.pdb",
+    "bytes": 33140,
+    "sha256": "f9764796da2d221f661efca802ea3e2147f3c035af8ea41c76c3eb187359c492"
+  },
+  {
+    "path": "source/weather/build.ps1",
+    "bytes": 3652,
+    "sha256": "3383b69df7bc7bb933f79f0e52097c68259f1a7ed8deae1ec775be2bb3ddd7dd"
+  },
+  {
+    "path": "source/weather/build_out.log",
+    "bytes": 194,
+    "sha256": "36b8f53bed8ffa3b955f46db4e2ff9c2b4e7c5f29d28307cafaa082db4c9a52e"
+  },
+  {
+    "path": "source/weather/obj/Release/net10.0-windows10.0.19041.0/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs",
+    "bytes": 196,
+    "sha256": "f79c1ad9a9fc76110b3655f5bfb5ff4e3168e9addceff05b937c0796f0ec34eb"
+  },
+  {
+    "path": "source/weather/obj/Release/net10.0-windows10.0.19041.0/Weather.AssemblyInfo.cs",
+    "bytes": 1585,
+    "sha256": "7fb755114e5de08c6c150ff6132c6ef40e9dd4a398132468d66d3e786064d5c9"
+  },
+  {
+    "path": "source/weather/obj/Release/net10.0-windows10.0.19041.0/Weather.AssemblyInfoInputs.cache",
+    "bytes": 65,
+    "sha256": "76fca3cce4184e82881f964925e8da71c60079e14d096d74e1ce9a43c05efa52"
+  },
+  {
+    "path": "source/weather/obj/Release/net10.0-windows10.0.19041.0/Weather.GeneratedMSBuildEditorConfig.editorconfig",
+    "bytes": 1499,
+    "sha256": "027df70d4a03f5a63eda8235e78f9278aa3a77a1aec7d474161cc31771c8c2a3"
+  },
+  {
+    "path": "source/weather/obj/Release/net10.0-windows10.0.19041.0/Weather.GlobalUsings.g.cs",
+    "bytes": 241,
+    "sha256": "7ec8a19f8073eeab9675baf37f04dc701e4305a13ab35ced94b003d8e5a80aad"
+  },
+  {
+    "path": "source/weather/obj/Release/net10.0-windows10.0.19041.0/Weather.assets.cache",
+    "bytes": 143,
+    "sha256": "e32fcaf25ed0aeb3e5df1b3fb80e253a2d6eaed3fba18aaaa561f32997ad8c2b"
+  },
+  {
+    "path": "source/weather/obj/Release/net10.0-windows10.0.19041.0/Weather.csproj.AssemblyReference.cache",
+    "bytes": 8668,
+    "sha256": "717d9e523682277d0930b57cbf11ced34e1aa97aefc5159183392414436f2909"
+  },
+  {
+    "path": "source/weather/obj/Release/net10.0-windows10.0.19041.0/Weather.csproj.CoreCompileInputs.cache",
+    "bytes": 65,
+    "sha256": "8b6d21fe9632ede113e54e105e4fbfca83d1f06ef2d9eab821bb210f322ba78d"
+  },
+  {
+    "path": "source/weather/obj/Release/net10.0-windows10.0.19041.0/Weather.csproj.FileListAbsolute.txt",
+    "bytes": 1402,
+    "sha256": "085f527e8b1091b263cce7953c44652794bf986ec81ff4ed3afbbb96113ffc7e"
+  },
+  {
+    "path": "source/weather/obj/Release/net10.0-windows10.0.19041.0/Weather.dll",
+    "bytes": 86016,
+    "sha256": "1f284cea551326ab6eedb7c3b68aebcec7f87b185caad8df8fb0c0b094c7703f"
+  },
+  {
+    "path": "source/weather/obj/Release/net10.0-windows10.0.19041.0/Weather.pdb",
+    "bytes": 33140,
+    "sha256": "f9764796da2d221f661efca802ea3e2147f3c035af8ea41c76c3eb187359c492"
+  },
+  {
+    "path": "source/weather/obj/Release/net10.0-windows10.0.19041.0/ref/Weather.dll",
+    "bytes": 21504,
+    "sha256": "7545f288b9e9553c3cdcea3acb7d2b149ebf658e2888269e907cea6f07ab955e"
+  },
+  {
+    "path": "source/weather/obj/Release/net10.0-windows10.0.19041.0/refint/Weather.dll",
+    "bytes": 21504,
+    "sha256": "7545f288b9e9553c3cdcea3acb7d2b149ebf658e2888269e907cea6f07ab955e"
+  },
+  {
+    "path": "source/weather/obj/Weather.csproj.nuget.dgspec.json",
+    "bytes": 22567,
+    "sha256": "79a13557374b7fea5cc80266ff5e246de89639f56d1321e50e693f6d675b9cea"
+  },
+  {
+    "path": "source/weather/obj/Weather.csproj.nuget.g.props",
+    "bytes": 1094,
+    "sha256": "eb34653eeb58499974efd0d586fbf93da74e67d6f8c12b59572613bcae282496"
+  },
+  {
+    "path": "source/weather/obj/Weather.csproj.nuget.g.targets",
+    "bytes": 149,
+    "sha256": "b14461e0cb1be3f77fcf9fe2fdd62889325ca92523d0f606980ed59eb5c4aa1c"
+  },
+  {
+    "path": "source/weather/obj/project.assets.json",
+    "bytes": 21873,
+    "sha256": "8ab4bcd98bb3edf143d98b6de6a578cc4ac465dd63259decf2e7c6ca9ec608ba"
+  },
+  {
+    "path": "source/weather/obj/project.nuget.cache",
+    "bytes": 459,
+    "sha256": "157a8d8b5ba6e246d2cdac607a88fed01c44fee9bc7d144695f94aee1c098441"
+  },
+  {
+    "path": "source/weather/plugin.json",
+    "bytes": 124,
+    "sha256": "e6310cb9337753b57ea3baf2bc664e4c18a4bbb44744ae0f4f2ca7893c391661"
+  },
+  {
+    "path": "source/weather/publish/Weather.dll",
+    "bytes": 86016,
+    "sha256": "1f284cea551326ab6eedb7c3b68aebcec7f87b185caad8df8fb0c0b094c7703f"
+  },
+  {
+    "path": "source/weather/publish/plugin.json",
+    "bytes": 124,
+    "sha256": "e6310cb9337753b57ea3baf2bc664e4c18a4bbb44744ae0f4f2ca7893c391661"
+  },
+  {
+    "path": "source/weather-checks/Program.cs",
+    "bytes": 2837,
+    "sha256": "2a1686951649e15b81e4349cac175d0aadb3417671a3badac92cbc4417ad7f57"
+  },
+  {
+    "path": "source/weather-checks/WeatherMspChecks.csproj",
+    "bytes": 384,
+    "sha256": "c4c61019f83d901fc56889a3498552cb766b60ac1e9dc2e25cb19c24bd55d9ba"
+  }
+]

@@ -1,0 +1,5 @@
+版本：1.8.7
+DLL：646656 / 5000000 字节
+ZIP：302340 / 15000000 字节
+DLL SHA-256：AB9EA643E413DCFCE59033A4F98A7AF09FEAA3035B48604ABDE594B9B9889415
+文件：CalendarPlanner/API-REVIEW.md, CalendarPlanner/calendar-days.png, CalendarPlanner/CalendarPlanner.dll, CalendarPlanner/LICENSE, CalendarPlanner/LUCIDE-LICENSE.txt, CalendarPlanner/MARKETPLACE.md, CalendarPlanner/PERFORMANCE.md, CalendarPlanner/plugin.json, CalendarPlanner/README.md, CalendarPlanner/TYME-LICENSE.txt, CalendarPlanner/VALIDATION.md

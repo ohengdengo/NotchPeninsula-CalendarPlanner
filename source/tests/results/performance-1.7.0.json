@@ -1,0 +1,62 @@
+[
+  {
+    "label": "empty-first-draw",
+    "count": 1,
+    "meanMs": 19.5842,
+    "p95Ms": 19.5842,
+    "maxMs": 19.5842,
+    "bytesPerDraw": 19864
+  },
+  {
+    "label": "empty-steady",
+    "count": 500,
+    "meanMs": 0.09316159999999975,
+    "p95Ms": 0.1219,
+    "maxMs": 0.3587,
+    "bytesPerDraw": 0
+  },
+  {
+    "label": "1000-events-first-draw",
+    "count": 1,
+    "meanMs": 1.1652,
+    "p95Ms": 1.1652,
+    "maxMs": 1.1652,
+    "bytesPerDraw": 5928
+  },
+  {
+    "label": "1000-events-content-ready",
+    "elapsedMs": 109.5084
+  },
+  {
+    "label": "1000-events-steady",
+    "count": 500,
+    "meanMs": 0.09063479999999982,
+    "p95Ms": 0.1051,
+    "maxMs": 0.1838,
+    "bytesPerDraw": 0
+  },
+  {
+    "label": "1000-events-agenda",
+    "count": 500,
+    "meanMs": 0.09197379999999987,
+    "p95Ms": 0.1223,
+    "maxMs": 0.3536,
+    "bytesPerDraw": 0
+  },
+  {
+    "label": "1000-events-important",
+    "count": 500,
+    "meanMs": 0.11344099999999986,
+    "p95Ms": 0.1542,
+    "maxMs": 4.131,
+    "bytesPerDraw": 0
+  },
+  {
+    "label": "festivals-steady",
+    "count": 500,
+    "meanMs": 0.0929195999999999,
+    "p95Ms": 0.1254,
+    "maxMs": 0.367,
+    "bytesPerDraw": 0
+  }
+]

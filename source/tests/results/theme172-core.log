@@ -1,0 +1,105 @@
+PASS 2026 lunar new year
+PASS spring festival
+PASS new year eve
+PASS mid-autumn
+PASS Qingming appears as festival as well as term
+PASS tree planting day
+PASS national commemoration
+PASS national day
+PASS upcoming festival list includes December observance
+PASS lunar traditional festival listed
+PASS autumn equinox harvest festival
+PASS traditional lunar festival not duplicated in leap month
+PASS official 2026 winter commencement
+PASS official 2026 clear and bright
+PASS non-term day
+PASS next solar term
+PASS upcoming includes solar term
+PASS non-term future date
+PASS computed year 2100 agrees with observatory dates
+PASS 24 terms per year 1902-2099
+PASS 24 computed terms per year after 2099
+PASS lunar dates after 2099
+PASS lunar calculations near representable endpoints
+PASS solar terms in year 9999
+PASS lunar yearly anniversary after 2100
+PASS future lunar recurring schedule
+PASS startup brief fits single-line host toast
+PASS nearby festival is not displaced by solar term
+PASS startup fields selectable
+PASS date-only brief
+PASS startup notice keeps calendar, weather and saying on separate rows without labels
+PASS missing saying retains calendar row and centered weather row
+PASS missing weather retains calendar and saying rows
+PASS missing MSP data preserves calendar notice
+PASS disabled provider fields stay hidden
+PASS minute-precision daily cue times
+PASS reject invalid daily cue time
+PASS morning cue due in configured minute
+PASS daily cue deduplicated by local date
+PASS missed time does not fire later
+PASS midnight cue belongs to new local date
+PASS evening default title says good evening
+PASS evening cue summarizes tomorrow
+PASS morning title and body templates expand independently
+PASS evening next-item placeholder uses tomorrow
+PASS empty body displays title only
+PASS unknown placeholder rejected
+PASS fixed message text retained
+PASS island display defaults to time first and legacy icon hidden
+PASS island clock defaults without seconds
+PASS island seconds toggle changes clock text
+PASS island weekday switches between short and full wording
+PASS island item up and down change order
+PASS island order and fields roundtrip
+PASS invalid saved island settings recover and legacy icon carries forward
+PASS island cannot hide all content
+PASS single event
+PASS single does not repeat
+PASS overnight overlap
+PASS daily seven occurrences
+PASS weekdays excludes weekends
+PASS weekly
+PASS monthly skip absent date
+PASS Feb 29 skips common year
+PASS Feb 29 leap year
+PASS lunar annual birthday
+PASS leap lunar month fallback
+PASS not early
+PASS advance trigger
+PASS dedup
+PASS restart within 24 hours catches up
+PASS older than 24 hours not replayed
+PASS 7 day advance
+PASS disabled reminder
+PASS all day 09:00
+PASS empty calendar skips reminder scan
+PASS disabled schedule skips reminder scan
+PASS enabled reminder resumes scan
+PASS revision changes on edit
+PASS acknowledging reminders preserves calendar content cache
+PASS persisted dedup across restart
+PASS stale reminder rejected after edit
+PASS export restore
+PASS delete persists
+PASS corrupt data protected
+PASS last backup loaded
+PASS cannot overwrite corrupt original
+PASS invalid title rejected
+ALL 88 CHECKS PASSED
+PASS optimized recurrence agrees with daily scan: None 20240229
+PASS optimized recurrence agrees with daily scan: None 20230325
+PASS optimized recurrence agrees with daily scan: Daily 20240229
+PASS optimized recurrence agrees with daily scan: Daily 20230325
+PASS optimized recurrence agrees with daily scan: Weekdays 20240229
+PASS optimized recurrence agrees with daily scan: Weekdays 20230325
+PASS optimized recurrence agrees with daily scan: Weekly 20240229
+PASS optimized recurrence agrees with daily scan: Weekly 20230325
+PASS optimized recurrence agrees with daily scan: Monthly 20240229
+PASS optimized recurrence agrees with daily scan: Monthly 20230325
+PASS optimized recurrence agrees with daily scan: Yearly 20240229
+PASS optimized recurrence agrees with daily scan: Yearly 20230325
+PASS optimized recurrence agrees with daily scan: LunarYearly 20240229
+PASS optimized recurrence agrees with daily scan: LunarYearly 20230325
+PASS background recurrence can be cancelled
+TOTAL 103 CORE CHECKS PASSED

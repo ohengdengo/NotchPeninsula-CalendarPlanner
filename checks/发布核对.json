@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-17",
+  "versions": {
+    "CalendarPlanner": "1.8.7",
+    "Weather": "1.3.1",
+    "OneSaying": "1.4.0"
+  },
+  "calendar_release_checks": {
+    "core": 103,
+    "tools": 84,
+    "ui": 199,
+    "performance": 37,
+    "live": 55,
+    "total": 478
+  },
+  "handoff_checks": "hashes, archive CRCs, versions, release sizes, source ZIP equivalence, provider files unchanged",
+  "windows_acceptance": "pending",
+  "scope": "v1.8.0 字体统一与可调；v1.8.1 次级文字三套配色方案；v1.8.2 玻璃态次级文字跟随主文字色；v1.8.3 详情页默认头部态按需展开、自动收起设置、字号整页等比缩放与宽高自适应；v1.8.4 首帧即显头部农历/节日、页签严格按需加载、展开动画字号恒定不再弹出、重开复位到未选中头部态；v1.8.5 修复右键打开后按键全部失效（命中换算重复减 rect.Left）；v1.8.6 详情页宽高共用比例尺、收起态不再越过页签栏，改字号立即重测生效；v1.8.7 字号真改 TextSize 避免放大发虚、页面按宿主 480 等比适配不再裁底部，设置返回回未选中态并去掉收起二次动画。Id/slug/作者/DLL名/目录名均未改",
+  "rebuild_2026_11_29": {
+    "calendar_version": "1.8.7",
+    "calendar_dll_sha256": "cf3374dfc15c4538b44cf3775e3488be8df931d933248b9445ad0954406de3c6",
+    "calendar_dll_bytes": 646144,
+    "calendar_zip_bytes": 301477,
+    "checks": "478 (core103/tools84/ui199/perf37/live55) + package pass + entry pass + integrity 368 + ZIP audit; Windows real-device still pending"
+  }
+}

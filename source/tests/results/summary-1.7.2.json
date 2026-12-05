@@ -1,0 +1,16 @@
+{
+  "version": "1.7.2",
+  "date": "2026-11-17",
+  "checks": {
+    "core": 103,
+    "tools": 84,
+    "ui": 142,
+    "performance": 35,
+    "live": 55,
+    "total": 419
+  },
+  "additionalCompatibilityUiChecks": 142,
+  "windowsDesktopTested": false,
+  "hostEntryVersion": "1.7.2",
+  "managedTypes": 341
+}

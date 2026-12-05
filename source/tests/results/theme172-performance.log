@@ -1,0 +1,36 @@
+PASS all performance optimizations enabled by default
+PASS opening animation defers calendar data requests
+PASS opening month loads only month and selected day
+PASS optimized cached month preserves tab hit targets
+PASS cached static drawing avoids per-frame lists and strings
+PASS static page reuses recorded picture
+PASS static foreground image matches host render density
+PASS static page reuses its foreground image
+PASS host text theme invalidates foreground cache
+PASS same-month selection retains calendar grid while day loads
+PASS rapid same-month selections retain grid
+PASS month navigation publishes requested month
+PASS month change invalidates picture
+PASS agenda tab avoids month and festival work
+PASS festival tab initially loads first page and lookahead
+PASS festival page navigation loads additional rows on demand
+PASS festival incremental loading preserves earlier results
+PASS compatibility switch rebuilds complete legacy festival data
+PASS store version invalidates async data
+PASS performance settings have separate adaptive switch
+PASS one performance toggle leaves others enabled
+PASS master switch supports synchronous compatibility mode
+PASS returning from compatibility mode restores optimized page
+PASS independent switch remains usable: BackgroundData
+PASS independent switch remains usable: PageCache
+PASS independent switch remains usable: ReducedMotion
+PASS synchronous option still loads only visible month
+PASS background request started
+PASS rapid navigation discards obsolete request
+PASS cancelled work does not publish stale data or report errors
+PASS worker failure publishes a non-looping error state
+PASS failed page can be explicitly retried
+PASS cancellable worker entered
+PASS cancelled worker yields to new visible page
+PASS disposal clears pending page data
+35 PERFORMANCE CHECKS PASSED

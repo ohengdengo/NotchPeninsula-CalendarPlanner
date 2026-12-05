@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup>
+  <OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework>
+  <ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable>
+  <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  <HostApiRoot Condition="'$(HostApiRoot)' == ''">../../NotchPeninsula/Plugin</HostApiRoot>
+</PropertyGroup>
+<ItemGroup>
+  <Compile Include="../ClockTools.cs"/><Compile Include="../ProductivityCore.cs"/>
+  <Compile Include="../WeatherAppearance.cs"/><Compile Include="../LiveTimeWindows.cs"/><Compile Include="../LiveTimeDetailPage.cs"/>
+  <Compile Include="$(HostApiRoot)/PluginApi.cs"/>
+  <Compile Include="$(HostApiRoot)/LiveWindowApi.cs"/>
+  <Compile Include="LiveChecks.cs"/>
+  <PackageReference Include="SkiaSharp" Version="2.88.8"/>
+  <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="2.88.8"/>
+  <PackageReference Include="SkiaSharp.NativeAssets.Win32" Version="2.88.8"/>
+</ItemGroup>
+</Project>

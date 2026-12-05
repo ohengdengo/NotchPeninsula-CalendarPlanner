@@ -1,0 +1,86 @@
+PASS empty tools skip alert scan
+PASS note preserves unicode and line breaks
+PASS pinned first
+PASS edit replaces note
+PASS notes survive restart
+PASS delete note
+PASS empty note rejected
+PASS oversized note rejected
+PASS running timer keeps alert scan active
+PASS timer not early
+PASS paused timer skips alert scan
+PASS pause preserves remainder
+PASS pause survives restart
+PASS resume excludes pause time
+PASS expired timer recovers after long shutdown
+PASS timer acknowledged once
+PASS timer dedup survives restart
+PASS completed timer cannot resume
+PASS reset restores duration
+PASS 24 hour display
+PASS zero duration rejected
+PASS excess duration rejected
+PASS HH:mm:ss duration range
+PASS zero typed duration rejected
+PASS timer text requires two-digit groups
+PASS picker column wrap
+PASS world clock defaults
+PASS v1.5.6 tool data upgrades without losing defaults
+PASS duplicate city skipped
+PASS city selection survives restart
+PASS unknown city rejected
+PASS world clock observes seasonal offset
+PASS China city local time
+PASS world clock alone skips alert scan
+PASS stopwatch counts upward
+PASS lap timestamps accumulate
+PASS running stopwatch skips alert scan
+PASS long stopwatch laps keep total hours
+PASS paused stopwatch and laps persist
+PASS cannot lap paused stopwatch
+PASS stopwatch survives restart and resume
+PASS stopwatch reset clears laps
+PASS replaced timer invalidates pending notification
+PASS extended timer survives restart
+PASS past single alarm scheduled tomorrow
+PASS new alarm never catches yesterday
+PASS single alarm disables on delivery
+PASS reenable advances to future
+PASS daily alarm due
+PASS daily dedup persists
+PASS daily next occurrence
+PASS alarm catchup limited to 24 hours
+PASS editing invalidates queued alarm
+PASS delete invalidates queued alarm
+PASS weekdays skip weekend
+PASS weekend schedule
+PASS 2026 adjusted workday and Mid-Autumn break
+PASS 2027 adjusted Sunday and Dragon Boat break
+PASS unknown annual schedule never guessed
+PASS explicit ring date persists through restart
+PASS expired single ring date rejected
+PASS custom weekly weekday mask
+PASS custom ringing duration carried into alert
+PASS snooze waits for interval and shows next ring
+PASS snooze dedup survives restart
+PASS single alarm disables after final repeat
+PASS cross-midnight repeat remains visible and fires
+PASS cross-midnight final repeat disables once alarm
+PASS expired single alarm does not keep background scan active
+PASS invalid hour rejected
+PASS export restores data
+PASS corruption loads backup read only
+PASS read only prevents overwriting damaged original
+PASS corrupt store suppresses notifications
+74 checks passed
+PASS cached timer exact deadline and long shutdown 2026-11-02T10:00:00.0000000+08:00
+PASS cached timer exact deadline and long shutdown 2026-11-02T10:00:14.0000000+08:00
+PASS cached timer exact deadline and long shutdown 2026-11-02T10:00:15.0000000+08:00
+PASS cached timer exact deadline and long shutdown 2026-11-02T10:00:15.1999999+08:00
+PASS cached timer exact deadline and long shutdown 2026-11-04T10:00:00.0000000+08:00
+PASS cached alarm 24-hour catch-up boundary 2026-11-02T10:00:00.0000000+08:00
+PASS cached alarm 24-hour catch-up boundary 2026-11-02T10:00:00.0000001+08:00
+PASS cached alarm 24-hour catch-up boundary 2026-11-02T10:00:59.0000000+08:00
+PASS cached alarm 24-hour catch-up boundary 2026-11-02T10:01:00.0000000+08:00
+PASS public arrays preserve store encapsulation
+TOTAL 84 PRODUCTIVITY CHECKS PASSED

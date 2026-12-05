@@ -1,0 +1,11 @@
+{
+  "version": "1.7.1",
+  "date": "2026-11-14",
+  "core": 103,
+  "tools": 84,
+  "ui": 126,
+  "performance": 35,
+  "live": 55,
+  "total": 403,
+  "windowsDesktopTested": false
+}

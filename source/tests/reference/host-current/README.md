@@ -1,0 +1,1 @@
+官方接口参考，非宿主安装程序。PluginApi、PluginHost、Renderer.Plugin 于2026-11-17从 https://github.com/GEORGEWWWU/NotchPeninsula 的 main 分支获取。LiveWindowApi沿用2.2 a661767对应快照。上级tests目录默认不编入插件。分别用Plugin/PluginApi.cs和旧host-v22对应接口执行UI检查。原协议生产构建仍使用实际宿主程序集。

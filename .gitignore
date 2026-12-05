@@ -1,0 +1,15 @@
+# 编译与中间产物
+bin/
+obj/
+*.pdb
+.vs/
+
+# 本机编辑器 / 系统
+.DS_Store
+Thumbs.db
+*.user
+*.suo
+
+# 交付的历史版本包（仅保留最新 releases）
+releases/CalendarPlanner-v1.8.5.zip
+releases/CalendarPlanner-v1.8.6.zip
