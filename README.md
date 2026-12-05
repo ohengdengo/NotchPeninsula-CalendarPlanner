@@ -1,5 +1,7 @@
 # NotchPeninsula · 日历日程插件
 
+https://github.com/GEORGEWWWU/NotchPeninsula
+
 日历日程 · 重要日 · 便签 · 闹钟计时器，NotchPeninsula（Windows 灵动岛）的独立插件。
 
 - 插件 Id / slug：`calendar-planner`
